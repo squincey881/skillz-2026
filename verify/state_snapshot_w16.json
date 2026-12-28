@@ -1,0 +1,5588 @@
+{
+ "schema": "skillz-model-state/1",
+ "generated": "2026-12-22",
+ "through_week": 16,
+ "league": {
+  "id": 211966,
+  "season": 2026,
+  "reg_weeks": 14,
+  "playoff_teams": 6,
+  "byes": 2,
+  "trade_deadline_week": 12,
+  "notes": "Regular season complete at Wk14. Wk15 quarter-finals played. Wk16 semis, Wk17 final."
+ },
+ "method": {
+  "lineup": "QB, RB, 2WR, TE, RB/WR flex, K, D/ST = 8 starters (ESPN slots 0,2,4x2,6,3,17,16). IR slot 21 excluded.",
+  "curve": "ppw(pos,rank)=max(2.0k, a*k - b*k*ln(rank))",
+  "calibration_k": 1.137812042236328,
+  "calibration_basis": "observed 104.09 pts/team-game over 180 team-games, Weeks 1-15 (was 104.29/168 after Wk14)",
+  "curve_params_base": {
+   "QB": [
+    22.0,
+    2.41
+   ],
+   "RB": [
+    18.0,
+    2.41
+   ],
+   "WR": [
+    17.0,
+    2.0
+   ],
+   "TE": [
+    13.5,
+    2.61
+   ],
+   "K": [
+    9.5,
+    0.6
+   ],
+   "D/ST": [
+    9.5,
+    0.9
+   ]
+  },
+  "replacement_base": {
+   "QB": 13.0,
+   "RB": 7.5,
+   "WR": 7.5,
+   "TE": 4.0,
+   "K": 7.0,
+   "D/ST": 6.0
+  },
+  "sim": {
+   "sigma": 22.734256544583126,
+   "sigma_basis": "pooled within-team SD of 180 team-games (was 22.88 after Wk14)",
+   "n": 20000,
+   "weeks_remaining": "playoffs 16-17",
+   "seed": 20261222
+  },
+  "trade_value_scale": 26.0,
+  "pick27": {
+   "values": [
+    205,
+    150,
+    125,
+    105,
+    90,
+    78,
+    68,
+    58,
+    50,
+    44,
+    38,
+    33,
+    28,
+    22,
+    15
+   ],
+   "basis": "unchanged; HELD is the real ledger and no picks have moved since the deadline."
+  },
+  "ros_source": "4for4 rest-of-season. FRESH PULL 22 Dec 2026, taken through the built-in browser after Sean signed in; replaces the 10 Dec pull that was twelve days stale. 90 rows: QB40 RB90 WR89 TE40 K32 DEF32. Saved at /home/claude/w16/ros_w16.csv. Names are bare in the CSV - the live table returns 'Josh Allen (BUF)', so strip the (TEAM) suffix when rebuilding it.",
+  "alias": {
+   "chig okonkwo": "chigoziem okonkwo"
+  },
+  "data_source": "ALL ESPN DATA PULLED THROUGH THE BUILT-IN BROWSER - no copy-paste. See handoff."
+ },
+ "teams": {
+  "Sean Quincey": "Guardians of The Fantasy",
+  "Brian Haas": "@haasomeone",
+  "Dannie Walker": "Aura Farmers",
+  "Kevin Flanagan": "Love thy Nabers Waddle",
+  "Darryl Powell": "🏆 The History Makers !!!!",
+  "Eric Counihan": "Team Racounihans",
+  "Patrick Hanna": "Beer is My H2O",
+  "James Lombardi": "Stu The Assassin",
+  "Brian Clemens": "RESPECT MY CONGLOMERATE",
+  "Jon Nairn": "WHO'S NEXT?",
+  "Kevin Clemens": "Folsom Bulldogz",
+  "Ken Tinkham": "Staff Infection"
+ },
+ "standings": {
+  "Sean Quincey": {
+   "w": 7,
+   "l": 7,
+   "pf": 1361.4,
+   "w1": 156.6,
+   "w2": 111.0,
+   "w3": 82.5,
+   "w4": 83.6,
+   "w5": 114.1,
+   "w6": 95.0,
+   "w7": 76.5,
+   "w8": 133.5,
+   "w9": 76.7,
+   "w10": 78.8,
+   "w11": 75.2,
+   "w12": 89.9,
+   "w13": 81.7,
+   "w14": 106.3,
+   "w15": 108.2,
+   "w16": 105
+  },
+  "Brian Haas": {
+   "w": 10,
+   "l": 4,
+   "pf": 1576.5,
+   "w1": 129.9,
+   "w2": 108.8,
+   "w3": 119.5,
+   "w4": 78.1,
+   "w5": 127.7,
+   "w6": 85.2,
+   "w7": 118.2,
+   "w8": 92.9,
+   "w9": 94.4,
+   "w10": 120.4,
+   "w11": 102.5,
+   "w12": 121.2,
+   "w13": 130.7,
+   "w14": 147.0,
+   "w15": 93.8,
+   "w16": 126.5
+  },
+  "Dannie Walker": {
+   "w": 6,
+   "l": 8,
+   "pf": 1341.1,
+   "w1": 103.5,
+   "w2": 59.5,
+   "w3": 93.8,
+   "w4": 123.9,
+   "w5": 136.3,
+   "w6": 99.1,
+   "w7": 109.5,
+   "w8": 93.9,
+   "w9": 102.4,
+   "w10": 66.9,
+   "w11": 113.4,
+   "w12": 82.9,
+   "w13": 59.3,
+   "w14": 96.7,
+   "w15": 82.6,
+   "w16": 73
+  },
+  "Kevin Flanagan": {
+   "w": 10,
+   "l": 4,
+   "pf": 1502.5,
+   "w1": 117.5,
+   "w2": 80.1,
+   "w3": 104.3,
+   "w4": 100.3,
+   "w5": 102.3,
+   "w6": 151.2,
+   "w7": 107.6,
+   "w8": 104.2,
+   "w9": 105.5,
+   "w10": 110.8,
+   "w11": 86.2,
+   "w12": 102.3,
+   "w13": 107.3,
+   "w14": 122.9,
+   "w15": 106.0,
+   "w16": 62.7
+  },
+  "Darryl Powell": {
+   "w": 11,
+   "l": 3,
+   "pf": 1722.1,
+   "w1": 108.5,
+   "w2": 161.3,
+   "w3": 89.3,
+   "w4": 134.1,
+   "w5": 124.5,
+   "w6": 83.2,
+   "w7": 141.9,
+   "w8": 99.5,
+   "w9": 130.7,
+   "w10": 157.3,
+   "w11": 134.2,
+   "w12": 129.6,
+   "w13": 98.7,
+   "w14": 129.3,
+   "w15": 90.9,
+   "w16": 84.6
+  },
+  "Eric Counihan": {
+   "w": 7,
+   "l": 7,
+   "pf": 1673.7,
+   "w1": 125.3,
+   "w2": 119.4,
+   "w3": 118.6,
+   "w4": 109.6,
+   "w5": 144.7,
+   "w6": 69.4,
+   "w7": 92.4,
+   "w8": 113.7,
+   "w9": 98.7,
+   "w10": 142.1,
+   "w11": 170.7,
+   "w12": 165.8,
+   "w13": 68.1,
+   "w14": 135.2,
+   "w15": 149.4,
+   "w16": 69.4
+  },
+  "Patrick Hanna": {
+   "w": 6,
+   "l": 8,
+   "pf": 1536.6,
+   "w1": 92.1,
+   "w2": 87.0,
+   "w3": 85.2,
+   "w4": 120.9,
+   "w5": 119.8,
+   "w6": 114.7,
+   "w7": 89.5,
+   "w8": 118.2,
+   "w9": 151.0,
+   "w10": 120.3,
+   "w11": 102.8,
+   "w12": 126.9,
+   "w13": 82.3,
+   "w14": 125.9,
+   "w15": 127.0,
+   "w16": 96.1
+  },
+  "James Lombardi": {
+   "w": 5,
+   "l": 9,
+   "pf": 1338.6,
+   "w1": 114.1,
+   "w2": 136.4,
+   "w3": 105.1,
+   "w4": 84.6,
+   "w5": 87.6,
+   "w6": 97.1,
+   "w7": 101.5,
+   "w8": 88.9,
+   "w9": 75.6,
+   "w10": 97.1,
+   "w11": 76.1,
+   "w12": 98.4,
+   "w13": 74.8,
+   "w14": 101.3,
+   "w15": 68.0,
+   "w16": 89
+  },
+  "Brian Clemens": {
+   "w": 7,
+   "l": 7,
+   "pf": 1523.7,
+   "w1": 97.0,
+   "w2": 101.2,
+   "w3": 142.7,
+   "w4": 115.9,
+   "w5": 79.4,
+   "w6": 89.9,
+   "w7": 81.7,
+   "w8": 101.4,
+   "w9": 92.1,
+   "w10": 165.9,
+   "w11": 124.7,
+   "w12": 100.9,
+   "w13": 119.5,
+   "w14": 111.4,
+   "w15": 98.5,
+   "w16": 74.8
+  },
+  "Jon Nairn": {
+   "w": 4,
+   "l": 10,
+   "pf": 1262.3,
+   "w1": 104.2,
+   "w2": 62.5,
+   "w3": 89.1,
+   "w4": 135.0,
+   "w5": 129.3,
+   "w6": 96.0,
+   "w7": 74.3,
+   "w8": 91.6,
+   "w9": 68.1,
+   "w10": 64.2,
+   "w11": 59.2,
+   "w12": 112.1,
+   "w13": 113.1,
+   "w14": 63.6,
+   "w15": 62.6,
+   "w16": 95.7
+  },
+  "Kevin Clemens": {
+   "w": 7,
+   "l": 7,
+   "pf": 1413.4,
+   "w1": 80.8,
+   "w2": 113.3,
+   "w3": 109.9,
+   "w4": 106.2,
+   "w5": 169.9,
+   "w6": 86.6,
+   "w7": 100.2,
+   "w8": 121.0,
+   "w9": 103.4,
+   "w10": 104.3,
+   "w11": 97.7,
+   "w12": 77.3,
+   "w13": 58.6,
+   "w14": 84.2,
+   "w15": 132.4,
+   "w16": 75.6
+  },
+  "Ken Tinkham": {
+   "w": 4,
+   "l": 10,
+   "pf": 1269.0,
+   "w1": 56.5,
+   "w2": 90.8,
+   "w3": 101.1,
+   "w4": 70.6,
+   "w5": 98.6,
+   "w6": 120.2,
+   "w7": 119.3,
+   "w8": 108.4,
+   "w9": 92.4,
+   "w10": 75.2,
+   "w11": 90.9,
+   "w12": 72.8,
+   "w13": 101.4,
+   "w14": 70.8,
+   "w15": 96.4,
+   "w16": 71.4
+  }
+ },
+ "ros_strength": {
+  "Darryl Powell": 119.4,
+  "Eric Counihan": 110.4,
+  "Brian Clemens": 108.8,
+  "Kevin Flanagan": 111.0,
+  "Kevin Clemens": 100.6,
+  "Brian Haas": 103.9,
+  "Sean Quincey": 102.4,
+  "Patrick Hanna": 106.0,
+  "Dannie Walker": 101.2,
+  "James Lombardi": 97.9,
+  "Ken Tinkham": 95.0,
+  "Jon Nairn": 92.4
+ },
+ "rosters": {
+  "Darryl Powell": [
+   {
+    "n": "Amon-Ra St. Brown",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 3,
+    "ppw": 16.81,
+    "v": 216
+   },
+   {
+    "n": "Joe Burrow",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 2,
+    "ppw": 23.08,
+    "v": 216
+   },
+   {
+    "n": "Jadarian Price",
+    "pos": "RB",
+    "slot": 21,
+    "inj": "",
+    "rk": null,
+    "ppw": 2.27,
+    "v": 0
+   },
+   {
+    "n": "Parker Washington",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 15,
+    "ppw": 13.15,
+    "v": 120
+   },
+   {
+    "n": "CeeDee Lamb",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 4,
+    "ppw": 16.15,
+    "v": 198
+   },
+   {
+    "n": "Jonathan Taylor",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 7,
+    "ppw": 15.11,
+    "v": 171
+   },
+   {
+    "n": "Travis Kelce",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 7,
+    "ppw": 9.56,
+    "v": 130
+   },
+   {
+    "n": "Seahawks D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 2,
+    "ppw": 10.08,
+    "v": 85
+   },
+   {
+    "n": "Kyle Monangai",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 24,
+    "ppw": 11.74,
+    "v": 84
+   },
+   {
+    "n": "Will Reichard",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 3,
+    "ppw": 10.04,
+    "v": 54
+   },
+   {
+    "n": "Kyren Williams",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 29,
+    "ppw": 11.22,
+    "v": 70
+   },
+   {
+    "n": "Christian McCaffrey",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 2,
+    "ppw": 18.54,
+    "v": 261
+   },
+   {
+    "n": "Shedeur Sanders",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 16,
+    "ppw": 17.39,
+    "v": 68
+   },
+   {
+    "n": "Jakobi Meyers",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 35,
+    "ppw": 11.23,
+    "v": 71
+   },
+   {
+    "n": "Raheim Sanders",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 49,
+    "ppw": 9.79,
+    "v": 33
+   }
+  ],
+  "Eric Counihan": [
+   {
+    "n": "Jahmyr Gibbs",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 1,
+    "ppw": 20.44,
+    "v": 310
+   },
+   {
+    "n": "Jameson Williams",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 19,
+    "ppw": 12.62,
+    "v": 107
+   },
+   {
+    "n": "Dak Prescott",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 8,
+    "ppw": 19.29,
+    "v": 118
+   },
+   {
+    "n": "Breece Hall",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 21,
+    "ppw": 12.11,
+    "v": 93
+   },
+   {
+    "n": "Chris Olave",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 12,
+    "ppw": 13.66,
+    "v": 134
+   },
+   {
+    "n": "Texans D/ST",
+    "pos": "D/ST",
+    "slot": 20,
+    "inj": "",
+    "rk": 13,
+    "ppw": 8.17,
+    "v": 35
+   },
+   {
+    "n": "Jared Goff",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 5,
+    "ppw": 20.58,
+    "v": 151
+   },
+   {
+    "n": "Cam Little",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 1,
+    "ppw": 10.79,
+    "v": 74
+   },
+   {
+    "n": "T.J. Hockenson",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 6,
+    "ppw": 10.02,
+    "v": 142
+   },
+   {
+    "n": "Khalil Shakir",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 32,
+    "ppw": 11.43,
+    "v": 76
+   },
+   {
+    "n": "Emmett Johnson",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 39,
+    "ppw": 10.41,
+    "v": 49
+   },
+   {
+    "n": "Trey McBride",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 3,
+    "ppw": 12.07,
+    "v": 196
+   },
+   {
+    "n": "Malachi Fields",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 49,
+    "ppw": 10.46,
+    "v": 51
+   },
+   {
+    "n": "Marvin Harrison Jr.",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 53,
+    "ppw": 10.29,
+    "v": 46
+   },
+   {
+    "n": "Commanders D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 19,
+    "ppw": 7.78,
+    "v": 25
+   }
+  ],
+  "Brian Clemens": [
+   {
+    "n": "Bijan Robinson",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 5,
+    "ppw": 16.03,
+    "v": 195
+   },
+   {
+    "n": "Chase Brown",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 26,
+    "ppw": 11.52,
+    "v": 78
+   },
+   {
+    "n": "DJ Moore",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 21,
+    "ppw": 12.39,
+    "v": 101
+   },
+   {
+    "n": "Carnell Tate",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 11,
+    "ppw": 13.86,
+    "v": 139
+   },
+   {
+    "n": "George Pickens",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 16,
+    "ppw": 13.01,
+    "v": 117
+   },
+   {
+    "n": "George Kittle",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 2,
+    "ppw": 13.27,
+    "v": 227
+   },
+   {
+    "n": "Brock Purdy",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 3,
+    "ppw": 21.97,
+    "v": 187
+   },
+   {
+    "n": "De'Zhaun Stribling",
+    "pos": "WR",
+    "slot": 21,
+    "inj": "",
+    "rk": 83,
+    "ppw": 9.27,
+    "v": 20
+   },
+   {
+    "n": "Woody Marks",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 36,
+    "ppw": 10.63,
+    "v": 55
+   },
+   {
+    "n": "Jake Bates",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 7,
+    "ppw": 9.46,
+    "v": 39
+   },
+   {
+    "n": "Ryan Flournoy",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 56,
+    "ppw": 10.16,
+    "v": 43
+   },
+   {
+    "n": "Michael Pittman Jr.",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 77,
+    "ppw": 9.44,
+    "v": 24
+   },
+   {
+    "n": "Mark Andrews",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 19,
+    "ppw": 6.6,
+    "v": 54
+   },
+   {
+    "n": "Adonai Mitchell",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 39,
+    "ppw": 10.98,
+    "v": 64
+   },
+   {
+    "n": "J.J. McCarthy",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 23,
+    "ppw": 16.4,
+    "v": 43
+   },
+   {
+    "n": "Browns D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 7,
+    "ppw": 8.8,
+    "v": 52
+   }
+  ],
+  "Kevin Flanagan": [
+   {
+    "n": "Malik Nabers",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 14,
+    "ppw": 13.31,
+    "v": 125
+   },
+   {
+    "n": "Jeremiyah Love",
+    "pos": "RB",
+    "slot": 21,
+    "inj": "",
+    "rk": 34,
+    "ppw": 10.79,
+    "v": 59
+   },
+   {
+    "n": "Drake London",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 9,
+    "ppw": 14.31,
+    "v": 151
+   },
+   {
+    "n": "Kenneth Walker III",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 3,
+    "ppw": 17.43,
+    "v": 232
+   },
+   {
+    "n": "Caleb Williams",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 6,
+    "ppw": 20.08,
+    "v": 138
+   },
+   {
+    "n": "Zach Charbonnet",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 11,
+    "ppw": 13.88,
+    "v": 139
+   },
+   {
+    "n": "Trevor Lawrence",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 10,
+    "ppw": 18.68,
+    "v": 102
+   },
+   {
+    "n": "Jonah Coleman",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 8,
+    "ppw": 14.75,
+    "v": 162
+   },
+   {
+    "n": "Bengals D/ST",
+    "pos": "D/ST",
+    "slot": 20,
+    "inj": "",
+    "rk": 6,
+    "ppw": 8.96,
+    "v": 56
+   },
+   {
+    "n": "Braelon Allen",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 35,
+    "ppw": 10.71,
+    "v": 57
+   },
+   {
+    "n": "Jordan Addison",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 51,
+    "ppw": 10.37,
+    "v": 48
+   },
+   {
+    "n": "Isaiah Likely",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 4,
+    "ppw": 11.22,
+    "v": 174
+   },
+   {
+    "n": "Christian Watson",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 5,
+    "ppw": 15.65,
+    "v": 185
+   },
+   {
+    "n": "Javonte Williams",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 10,
+    "ppw": 14.14,
+    "v": 146
+   },
+   {
+    "n": "Spencer Shrader",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 25,
+    "ppw": 8.59,
+    "v": 17
+   },
+   {
+    "n": "Packers D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 10,
+    "ppw": 8.43,
+    "v": 42
+   }
+  ],
+  "Kevin Clemens": [
+   {
+    "n": "James Cook III",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 4,
+    "ppw": 16.64,
+    "v": 211
+   },
+   {
+    "n": "Tetairoa McMillan",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 17,
+    "ppw": 12.87,
+    "v": 113
+   },
+   {
+    "n": "Tee Higgins",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 10,
+    "ppw": 14.07,
+    "v": 144
+   },
+   {
+    "n": "Jayden Daniels",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 13,
+    "ppw": 17.96,
+    "v": 83
+   },
+   {
+    "n": "Sam LaPorta",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 8,
+    "ppw": 9.17,
+    "v": 120
+   },
+   {
+    "n": "Bo Nix",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 18,
+    "ppw": 17.07,
+    "v": 60
+   },
+   {
+    "n": "Jaylen Warren",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 20,
+    "ppw": 12.24,
+    "v": 97
+   },
+   {
+    "n": "Cam Skattebo",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 22,
+    "ppw": 11.98,
+    "v": 90
+   },
+   {
+    "n": "Rams D/ST",
+    "pos": "D/ST",
+    "slot": 20,
+    "inj": "",
+    "rk": 18,
+    "ppw": 7.83,
+    "v": 26
+   },
+   {
+    "n": "Makai Lemon",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 47,
+    "ppw": 10.56,
+    "v": 53
+   },
+   {
+    "n": "Garrett Wilson",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 24,
+    "ppw": 12.09,
+    "v": 93
+   },
+   {
+    "n": "Jason Myers",
+    "pos": "K",
+    "slot": 20,
+    "inj": "",
+    "rk": 8,
+    "ppw": 9.37,
+    "v": 37
+   },
+   {
+    "n": "Juwan Johnson",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 24,
+    "ppw": 5.91,
+    "v": 36
+   },
+   {
+    "n": "Tyler Loop",
+    "pos": "K",
+    "slot": 21,
+    "inj": "",
+    "rk": null,
+    "ppw": 2.27,
+    "v": 0
+   },
+   {
+    "n": "Giants D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 22,
+    "ppw": 7.63,
+    "v": 21
+   },
+   {
+    "n": "Tyler Bass",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 4,
+    "ppw": 9.84,
+    "v": 49
+   }
+  ],
+  "Brian Haas": [
+   {
+    "n": "Justin Jefferson",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 6,
+    "ppw": 15.23,
+    "v": 175
+   },
+   {
+    "n": "Lamar Jackson",
+    "pos": "QB",
+    "slot": 21,
+    "inj": "",
+    "rk": 39,
+    "ppw": 14.95,
+    "v": 5
+   },
+   {
+    "n": "Bucky Irving",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 27,
+    "ppw": 11.42,
+    "v": 76
+   },
+   {
+    "n": "Brian Thomas Jr.",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 81,
+    "ppw": 9.32,
+    "v": 21
+   },
+   {
+    "n": "Tony Pollard",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 9,
+    "ppw": 14.43,
+    "v": 154
+   },
+   {
+    "n": "Jaxon Smith-Njigba",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 1,
+    "ppw": 19.3,
+    "v": 280
+   },
+   {
+    "n": "Colston Loveland",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 11,
+    "ppw": 8.22,
+    "v": 96
+   },
+   {
+    "n": "Denzel Boston",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 45,
+    "ppw": 10.66,
+    "v": 56
+   },
+   {
+    "n": "Evan McPherson",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 6,
+    "ppw": 9.57,
+    "v": 42
+   },
+   {
+    "n": "Harrison Butker",
+    "pos": "K",
+    "slot": 20,
+    "inj": "",
+    "rk": null,
+    "ppw": 2.27,
+    "v": 0
+   },
+   {
+    "n": "Chiefs D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 8,
+    "ppw": 8.66,
+    "v": 48
+   },
+   {
+    "n": "Justin Herbert",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 21,
+    "ppw": 16.65,
+    "v": 49
+   },
+   {
+    "n": "Pat Bryant",
+    "pos": "WR",
+    "slot": 3,
+    "inj": "",
+    "rk": 28,
+    "ppw": 11.74,
+    "v": 84
+   },
+   {
+    "n": "Baker Mayfield",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 20,
+    "ppw": 16.78,
+    "v": 52
+   },
+   {
+    "n": "AJ Barner",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 16,
+    "ppw": 7.11,
+    "v": 67
+   }
+  ],
+  "Sean Quincey": [
+   {
+    "n": "Derrick Henry",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 17,
+    "ppw": 12.69,
+    "v": 109
+   },
+   {
+    "n": "Bhayshul Tuten",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 13,
+    "ppw": 13.42,
+    "v": 128
+   },
+   {
+    "n": "Emeka Egbuka",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 34,
+    "ppw": 11.29,
+    "v": 72
+   },
+   {
+    "n": "Josh Allen",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 1,
+    "ppw": 24.98,
+    "v": 266
+   },
+   {
+    "n": "Ka'imi Fairbairn",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 2,
+    "ppw": 10.31,
+    "v": 61
+   },
+   {
+    "n": "Jordyn Tyson",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 43,
+    "ppw": 10.76,
+    "v": 58
+   },
+   {
+    "n": "Stefon Diggs",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 26,
+    "ppw": 11.9,
+    "v": 88
+   },
+   {
+    "n": "KC Concepcion",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 29,
+    "ppw": 11.66,
+    "v": 82
+   },
+   {
+    "n": "Blake Corum",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 12,
+    "ppw": 13.64,
+    "v": 133
+   },
+   {
+    "n": "Caleb Douglas",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 41,
+    "ppw": 10.87,
+    "v": 61
+   },
+   {
+    "n": "Tyler Warren",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 10,
+    "ppw": 8.5,
+    "v": 103
+   },
+   {
+    "n": "Cade Otton",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 22,
+    "ppw": 6.17,
+    "v": 42
+   },
+   {
+    "n": "Bears D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 15,
+    "ppw": 8.02,
+    "v": 31
+   },
+   {
+    "n": "Sione Vaki",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 50,
+    "ppw": 9.73,
+    "v": 32
+   },
+   {
+    "n": "Sean Tucker",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 28,
+    "ppw": 11.32,
+    "v": 73
+   }
+  ],
+  "Patrick Hanna": [
+   {
+    "n": "Puka Nacua",
+    "pos": "WR",
+    "slot": 21,
+    "inj": "",
+    "rk": null,
+    "ppw": 2.27,
+    "v": 0
+   },
+   {
+    "n": "Ja'Marr Chase",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 2,
+    "ppw": 17.73,
+    "v": 240
+   },
+   {
+    "n": "Dallas Goedert",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 31,
+    "ppw": 5.15,
+    "v": 16
+   },
+   {
+    "n": "J.K. Dobbins",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 47,
+    "ppw": 9.9,
+    "v": 36
+   },
+   {
+    "n": "Xavier Worthy",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 72,
+    "ppw": 9.59,
+    "v": 28
+   },
+   {
+    "n": "Chuba Hubbard",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 6,
+    "ppw": 15.54,
+    "v": 183
+   },
+   {
+    "n": "Jordan Love",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 4,
+    "ppw": 21.19,
+    "v": 167
+   },
+   {
+    "n": "Quinshon Judkins",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 41,
+    "ppw": 10.28,
+    "v": 46
+   },
+   {
+    "n": "C.J. Stroud",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 9,
+    "ppw": 18.97,
+    "v": 109
+   },
+   {
+    "n": "Panthers D/ST",
+    "pos": "D/ST",
+    "slot": 20,
+    "inj": "",
+    "rk": 23,
+    "ppw": 7.58,
+    "v": 20
+   },
+   {
+    "n": "Vikings D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 1,
+    "ppw": 10.79,
+    "v": 103
+   },
+   {
+    "n": "Germie Bernard",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 57,
+    "ppw": 10.12,
+    "v": 42
+   },
+   {
+    "n": "Mike Gesicki",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 20,
+    "ppw": 6.45,
+    "v": 50
+   },
+   {
+    "n": "Luther Burden III",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 22,
+    "ppw": 12.28,
+    "v": 98
+   },
+   {
+    "n": "Ashton Jeanty",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 15,
+    "ppw": 13.03,
+    "v": 117
+   },
+   {
+    "n": "Chris Boswell",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 13,
+    "ppw": 9.04,
+    "v": 28
+   }
+  ],
+  "Dannie Walker": [
+   {
+    "n": "Omarion Hampton",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 18,
+    "ppw": 12.53,
+    "v": 104
+   },
+   {
+    "n": "Drake Maye",
+    "pos": "QB",
+    "slot": 21,
+    "inj": "",
+    "rk": 35,
+    "ppw": 15.25,
+    "v": 13
+   },
+   {
+    "n": "Rico Dowdle",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 44,
+    "ppw": 10.08,
+    "v": 41
+   },
+   {
+    "n": "Broncos D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 9,
+    "ppw": 8.54,
+    "v": 45
+   },
+   {
+    "n": "Brock Bowers",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 1,
+    "ppw": 15.33,
+    "v": 280
+   },
+   {
+    "n": "Nico Collins",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 13,
+    "ppw": 13.48,
+    "v": 129
+   },
+   {
+    "n": "Ladd McConkey",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 25,
+    "ppw": 11.99,
+    "v": 90
+   },
+   {
+    "n": "Cam Ward",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 11,
+    "ppw": 18.42,
+    "v": 95
+   },
+   {
+    "n": "Josh Downs",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 30,
+    "ppw": 11.58,
+    "v": 80
+   },
+   {
+    "n": "Courtland Sutton",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 66,
+    "ppw": 9.79,
+    "v": 33
+   },
+   {
+    "n": "Harold Fannin Jr.",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 5,
+    "ppw": 10.56,
+    "v": 156
+   },
+   {
+    "n": "Justice Hill",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 38,
+    "ppw": 10.48,
+    "v": 51
+   },
+   {
+    "n": "RJ Harvey",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 37,
+    "ppw": 10.56,
+    "v": 53
+   },
+   {
+    "n": "Sam Darnold",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 19,
+    "ppw": 16.92,
+    "v": 56
+   },
+   {
+    "n": "DK Metcalf",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 36,
+    "ppw": 11.16,
+    "v": 69
+   },
+   {
+    "n": "Jason Sanders",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 9,
+    "ppw": 9.29,
+    "v": 35
+   }
+  ],
+  "James Lombardi": [
+   {
+    "n": "Davante Adams",
+    "pos": "WR",
+    "slot": 21,
+    "inj": "",
+    "rk": 38,
+    "ppw": 11.04,
+    "v": 66
+   },
+   {
+    "n": "D'Andre Swift",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 14,
+    "ppw": 13.22,
+    "v": 122
+   },
+   {
+    "n": "DeVonta Smith",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 18,
+    "ppw": 12.74,
+    "v": 110
+   },
+   {
+    "n": "Rhamondre Stevenson",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 19,
+    "ppw": 12.38,
+    "v": 100
+   },
+   {
+    "n": "Zay Flowers",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 8,
+    "ppw": 14.58,
+    "v": 158
+   },
+   {
+    "n": "Jaguars D/ST",
+    "pos": "D/ST",
+    "slot": 20,
+    "inj": "",
+    "rk": 11,
+    "ppw": 8.34,
+    "v": 40
+   },
+   {
+    "n": "Buccaneers D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 5,
+    "ppw": 9.14,
+    "v": 61
+   },
+   {
+    "n": "Chig Okonkwo",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 15,
+    "ppw": 7.3,
+    "v": 72
+   },
+   {
+    "n": "Dylan Sampson",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 46,
+    "ppw": 9.96,
+    "v": 38
+   },
+   {
+    "n": "Patrick Mahomes",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 7,
+    "ppw": 19.65,
+    "v": 127
+   },
+   {
+    "n": "Mike Evans",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 23,
+    "ppw": 12.18,
+    "v": 95
+   },
+   {
+    "n": "Ollie Gordon II",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 30,
+    "ppw": 11.13,
+    "v": 68
+   },
+   {
+    "n": "Bryce Young",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 14,
+    "ppw": 17.76,
+    "v": 78
+   },
+   {
+    "n": "Tyler Allgeier",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 40,
+    "ppw": 10.34,
+    "v": 47
+   },
+   {
+    "n": "Trey Smack",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 16,
+    "ppw": 8.9,
+    "v": 25
+   },
+   {
+    "n": "Tommy Tremble",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 26,
+    "ppw": 5.67,
+    "v": 29
+   }
+  ],
+  "Ken Tinkham": [
+   {
+    "n": "Saquon Barkley",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 23,
+    "ppw": 11.86,
+    "v": 87
+   },
+   {
+    "n": "Rashee Rice",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 33,
+    "ppw": 11.36,
+    "v": 74
+   },
+   {
+    "n": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 14,
+    "ppw": 7.51,
+    "v": 77
+   },
+   {
+    "n": "Matthew Golden",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 7,
+    "ppw": 14.88,
+    "v": 165
+   },
+   {
+    "n": "Josh Jacobs",
+    "pos": "RB",
+    "slot": 3,
+    "inj": "",
+    "rk": 16,
+    "ppw": 12.85,
+    "v": 113
+   },
+   {
+    "n": "Brandon Aubrey",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 5,
+    "ppw": 9.69,
+    "v": 45
+   },
+   {
+    "n": "Steelers D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 3,
+    "ppw": 9.66,
+    "v": 74
+   },
+   {
+    "n": "Travis Etienne Jr.",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 31,
+    "ppw": 11.04,
+    "v": 66
+   },
+   {
+    "n": "Matthew Stafford",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 24,
+    "ppw": 16.28,
+    "v": 39
+   },
+   {
+    "n": "Mike Washington Jr.",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 48,
+    "ppw": 9.84,
+    "v": 34
+   },
+   {
+    "n": "Tre Tucker",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 40,
+    "ppw": 10.93,
+    "v": 63
+   },
+   {
+    "n": "Alvin Kamara",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 60,
+    "ppw": 9.23,
+    "v": 19
+   },
+   {
+    "n": "Darren Waller",
+    "pos": "TE",
+    "slot": 20,
+    "inj": "",
+    "rk": 23,
+    "ppw": 6.04,
+    "v": 39
+   },
+   {
+    "n": "Jaylen Waddle",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 37,
+    "ppw": 11.1,
+    "v": 67
+   },
+   {
+    "n": "Fernando Mendoza",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 17,
+    "ppw": 17.23,
+    "v": 64
+   }
+  ],
+  "Jon Nairn": [
+   {
+    "n": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 27,
+    "ppw": 11.82,
+    "v": 86
+   },
+   {
+    "n": "Kaelon Black",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 43,
+    "ppw": 10.15,
+    "v": 42
+   },
+   {
+    "n": "Keenan Allen",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 42,
+    "ppw": 10.81,
+    "v": 60
+   },
+   {
+    "n": "Kirk Cousins",
+    "pos": "QB",
+    "slot": 20,
+    "inj": "",
+    "rk": 15,
+    "ppw": 17.57,
+    "v": 73
+   },
+   {
+    "n": "Aaron Jones Sr.",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 32,
+    "ppw": 10.95,
+    "v": 63
+   },
+   {
+    "n": "Jalen Coker",
+    "pos": "WR",
+    "slot": 3,
+    "inj": "",
+    "rk": 31,
+    "ppw": 11.5,
+    "v": 78
+   },
+   {
+    "n": "Jordan Mason",
+    "pos": "RB",
+    "slot": 20,
+    "inj": "",
+    "rk": 33,
+    "ppw": 10.87,
+    "v": 61
+   },
+   {
+    "n": "Jacory Croskey-Merritt",
+    "pos": "RB",
+    "slot": 2,
+    "inj": "",
+    "rk": 25,
+    "ppw": 11.63,
+    "v": 81
+   },
+   {
+    "n": "49ers D/ST",
+    "pos": "D/ST",
+    "slot": 16,
+    "inj": "",
+    "rk": 4,
+    "ppw": 9.37,
+    "v": 66
+   },
+   {
+    "n": "Rome Odunze",
+    "pos": "WR",
+    "slot": 4,
+    "inj": "",
+    "rk": 20,
+    "ppw": 12.5,
+    "v": 104
+   },
+   {
+    "n": "Antonio Williams",
+    "pos": "WR",
+    "slot": 20,
+    "inj": "",
+    "rk": 68,
+    "ppw": 9.72,
+    "v": 31
+   },
+   {
+    "n": "Dalton Kincaid",
+    "pos": "TE",
+    "slot": 6,
+    "inj": "",
+    "rk": 9,
+    "ppw": 8.82,
+    "v": 111
+   },
+   {
+    "n": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "slot": 0,
+    "inj": "",
+    "rk": 12,
+    "ppw": 18.18,
+    "v": 89
+   },
+   {
+    "n": "Justin Tucker",
+    "pos": "K",
+    "slot": 17,
+    "inj": "",
+    "rk": 26,
+    "ppw": 8.57,
+    "v": 16
+   }
+  ]
+ },
+ "wk12_wk13_detail": {
+  "12": {
+   "7": {
+    "score": 126.9,
+    "optimal": 135.9,
+    "wasted": 9.0,
+    "top": [
+     "Chuba Hubbard",
+     45.0
+    ],
+    "second": [
+     "C.J. Stroud",
+     34.7
+    ],
+    "bench_best": [
+     "Ashton Jeanty",
+     12.3
+    ]
+   },
+   "6": {
+    "score": 165.8,
+    "optimal": 165.9,
+    "wasted": 0.1,
+    "top": [
+     "Jahmyr Gibbs",
+     52.7
+    ],
+    "second": [
+     "Dak Prescott",
+     32.4
+    ],
+    "bench_best": [
+     "Jared Goff",
+     23.8
+    ]
+   },
+   "3": {
+    "score": 82.9,
+    "optimal": 104.1,
+    "wasted": 21.2,
+    "top": [
+     "Omarion Hampton",
+     21.9
+    ],
+    "second": [
+     "Geno Smith",
+     19.8
+    ],
+    "bench_best": [
+     "Cam Ward",
+     28.8
+    ]
+   },
+   "1": {
+    "score": 89.9,
+    "optimal": 122.9,
+    "wasted": 33.0,
+    "top": [
+     "Chris Rodriguez Jr.",
+     21.8
+    ],
+    "second": [
+     "Ka'imi Fairbairn",
+     16.0
+    ],
+    "bench_best": [
+     "Blake Corum",
+     30.5
+    ]
+   },
+   "9": {
+    "score": 100.9,
+    "optimal": 132.0,
+    "wasted": 31.1,
+    "top": [
+     "Bijan Robinson",
+     28.3
+    ],
+    "second": [
+     "Commanders D/ST",
+     20.0
+    ],
+    "bench_best": [
+     "Carnell Tate",
+     21.1
+    ]
+   },
+   "2": {
+    "score": 121.2,
+    "optimal": 134.5,
+    "wasted": 13.3,
+    "top": [
+     "Bucky Irving",
+     33.7
+    ],
+    "second": [
+     "Jaxon Smith-Njigba",
+     28.3
+    ],
+    "bench_best": [
+     "Brenton Strange",
+     8.3
+    ]
+   },
+   "4": {
+    "score": 102.3,
+    "optimal": 128.3,
+    "wasted": 26.0,
+    "top": [
+     "Javonte Williams",
+     34.8
+    ],
+    "second": [
+     "Trevor Lawrence",
+     18.6
+    ],
+    "bench_best": [
+     "Caleb Williams",
+     37.5
+    ]
+   },
+   "11": {
+    "score": 77.3,
+    "optimal": 99.8,
+    "wasted": 22.5,
+    "top": [
+     "James Cook III",
+     22.0
+    ],
+    "second": [
+     "Sam LaPorta",
+     12.4
+    ],
+    "bench_best": [
+     "Makai Lemon",
+     13.6
+    ]
+   },
+   "12": {
+    "score": 72.8,
+    "optimal": 81.4,
+    "wasted": 8.6,
+    "top": [
+     "Steelers D/ST",
+     28.0
+    ],
+    "second": [
+     "Fernando Mendoza",
+     15.5
+    ],
+    "bench_best": [
+     "Jaylen Waddle",
+     7.8
+    ]
+   },
+   "5": {
+    "score": 129.6,
+    "optimal": 130.6,
+    "wasted": 1.0,
+    "top": [
+     "Jonathan Taylor",
+     34.4
+    ],
+    "second": [
+     "Joe Burrow",
+     22.5
+    ],
+    "bench_best": [
+     "Kyle Monangai",
+     15.4
+    ]
+   },
+   "8": {
+    "score": 98.4,
+    "optimal": 176.7,
+    "wasted": 78.3,
+    "top": [
+     "D'Andre Swift",
+     25.7
+    ],
+    "second": [
+     "Zay Flowers",
+     24.5
+    ],
+    "bench_best": [
+     "DeVonta Smith",
+     46.5
+    ]
+   },
+   "10": {
+    "score": 112.1,
+    "optimal": 130.8,
+    "wasted": 18.7,
+    "top": [
+     "Jalen Coker",
+     28.2
+    ],
+    "second": [
+     "49ers D/ST",
+     15.0
+    ],
+    "bench_best": [
+     "Rome Odunze",
+     25.7
+    ]
+   }
+  },
+  "13": {
+   "6": {
+    "score": 68.1,
+    "optimal": 97.2,
+    "wasted": 29.1,
+    "top": [
+     "Jahmyr Gibbs",
+     21.0
+    ],
+    "second": [
+     "Jared Goff",
+     19.5
+    ],
+    "bench_best": [
+     "Khalil Shakir",
+     19.5
+    ]
+   },
+   "1": {
+    "score": 81.7,
+    "optimal": 101.4,
+    "wasted": 19.7,
+    "top": [
+     "Josh Allen",
+     29.5
+    ],
+    "second": [
+     "Blake Corum",
+     15.0
+    ],
+    "bench_best": [
+     "KC Concepcion",
+     17.9
+    ]
+   },
+   "2": {
+    "score": 130.7,
+    "optimal": 157.0,
+    "wasted": 26.3,
+    "top": [
+     "Justin Jefferson",
+     41.4
+    ],
+    "second": [
+     "Baker Mayfield",
+     23.5
+    ],
+    "bench_best": [
+     "Pat Bryant",
+     30.5
+    ]
+   },
+   "7": {
+    "score": 82.3,
+    "optimal": 105.5,
+    "wasted": 23.2,
+    "top": [
+     "Ja'Marr Chase",
+     26.2
+    ],
+    "second": [
+     "C.J. Stroud",
+     15.8
+    ],
+    "bench_best": [
+     "Jordan Love",
+     38.0
+    ]
+   },
+   "11": {
+    "score": 58.6,
+    "optimal": 97.4,
+    "wasted": 38.8,
+    "top": [
+     "Tetairoa McMillan",
+     19.9
+    ],
+    "second": [
+     "James Cook III",
+     13.3
+    ],
+    "bench_best": [
+     "Bo Nix",
+     30.6
+    ]
+   },
+   "3": {
+    "score": 59.3,
+    "optimal": 111.1,
+    "wasted": 51.8,
+    "top": [
+     "Josh Downs",
+     12.6
+    ],
+    "second": [
+     "Broncos D/ST",
+     11.0
+    ],
+    "bench_best": [
+     "Cam Ward",
+     34.7
+    ]
+   },
+   "5": {
+    "score": 98.7,
+    "optimal": 105.0,
+    "wasted": 6.3,
+    "top": [
+     "Christian McCaffrey",
+     22.3
+    ],
+    "second": [
+     "CeeDee Lamb",
+     20.4
+    ],
+    "bench_best": [
+     "Seahawks D/ST",
+     13.0
+    ]
+   },
+   "9": {
+    "score": 119.5,
+    "optimal": 124.0,
+    "wasted": 4.5,
+    "top": [
+     "Brock Purdy",
+     43.0
+    ],
+    "second": [
+     "Carnell Tate",
+     32.7
+    ],
+    "bench_best": [
+     "J.J. McCarthy",
+     20.0
+    ]
+   },
+   "10": {
+    "score": 113.1,
+    "optimal": 132.5,
+    "wasted": 19.4,
+    "top": [
+     "Rome Odunze",
+     34.4
+    ],
+    "second": [
+     "Keenan Allen",
+     19.4
+    ],
+    "bench_best": [
+     "Kirk Cousins",
+     34.4
+    ]
+   },
+   "4": {
+    "score": 107.3,
+    "optimal": 148.6,
+    "wasted": 41.3,
+    "top": [
+     "Zach Charbonnet",
+     28.5
+    ],
+    "second": [
+     "Drake London",
+     18.8
+    ],
+    "bench_best": [
+     "Caleb Williams",
+     33.3
+    ]
+   },
+   "8": {
+    "score": 74.8,
+    "optimal": 103.8,
+    "wasted": 29.0,
+    "top": [
+     "Patrick Mahomes",
+     19.1
+    ],
+    "second": [
+     "DeVonta Smith",
+     14.0
+    ],
+    "bench_best": [
+     "Bryce Young",
+     26.5
+    ]
+   },
+   "12": {
+    "score": 101.4,
+    "optimal": 113.7,
+    "wasted": 12.3,
+    "top": [
+     "Saquon Barkley",
+     28.3
+    ],
+    "second": [
+     "Matthew Golden",
+     25.6
+    ],
+    "bench_best": [
+     "Travis Etienne Jr.",
+     15.9
+    ]
+   }
+  }
+ },
+ "survivor": {
+  "eliminated": [
+   {
+    "wk": 1,
+    "who": "Ken Tinkham",
+    "score": 56.5
+   },
+   {
+    "wk": 2,
+    "who": "Dannie Walker",
+    "score": 59.5
+   },
+   {
+    "wk": 3,
+    "who": "Sean Quincey",
+    "score": 82.5
+   },
+   {
+    "wk": 4,
+    "who": "Brian Haas",
+    "score": 78.1
+   },
+   {
+    "wk": 5,
+    "who": "Brian Clemens",
+    "score": 79.4
+   },
+   {
+    "wk": 6,
+    "who": "Eric Counihan",
+    "score": 69.4
+   },
+   {
+    "wk": 7,
+    "who": "Jon Nairn",
+    "score": 74.3
+   },
+   {
+    "wk": 8,
+    "who": "James Lombardi",
+    "score": 88.9
+   },
+   {
+    "wk": 9,
+    "who": "Kevin Clemens",
+    "score": 103.4
+   },
+   {
+    "wk": 10,
+    "who": "Kevin Flanagan",
+    "score": 110.8
+   },
+   {
+    "wk": 11,
+    "who": "Patrick Hanna",
+    "score": 102.8
+   }
+  ],
+  "winner": [
+   "Darryl Powell"
+  ],
+  "note": "COMPLETE since Week 11. Powell won, and also took the top seed - first time anybody has done both."
+ },
+ "picks_2027": {
+  "held": {
+   "Sean Quincey": [
+    {
+     "rd": 1,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 2,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 3,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 4,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 5,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 7,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 8,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 9,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 10,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 11,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 12,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 13,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 14,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 15,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 6,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 4,
+     "origin": "Darryl Powell"
+    }
+   ],
+   "Brian Haas": [
+    {
+     "rd": 1,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 2,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 3,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 4,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 5,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 6,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 7,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 8,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 9,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 10,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 11,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 12,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 13,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 14,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 15,
+     "origin": "Brian Haas"
+    },
+    {
+     "rd": 3,
+     "origin": "Kevin Flanagan"
+    }
+   ],
+   "Dannie Walker": [
+    {
+     "rd": 1,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 2,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 3,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 4,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 5,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 7,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 8,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 10,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 11,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 12,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 13,
+     "origin": "Dannie Walker"
+    },
+    {
+     "rd": 15,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 12,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 9,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 6,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 8,
+     "origin": "Patrick Hanna"
+    }
+   ],
+   "Kevin Flanagan": [
+    {
+     "rd": 1,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 2,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 4,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 5,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 9,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 10,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 11,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 12,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 13,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 15,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 4,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 8,
+     "origin": "Kevin Flanagan"
+    }
+   ],
+   "Darryl Powell": [
+    {
+     "rd": 1,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 2,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 3,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 5,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 6,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 7,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 8,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 9,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 10,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 12,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 13,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 14,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 15,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 13,
+     "origin": "James Lombardi"
+    }
+   ],
+   "Eric Counihan": [
+    {
+     "rd": 1,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 2,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 3,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 4,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 5,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 7,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 8,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 9,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 10,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 11,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 12,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 13,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 14,
+     "origin": "Eric Counihan"
+    },
+    {
+     "rd": 15,
+     "origin": "Eric Counihan"
+    }
+   ],
+   "Patrick Hanna": [
+    {
+     "rd": 1,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 2,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 3,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 5,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 6,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 7,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 9,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 10,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 11,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 12,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 13,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 14,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 15,
+     "origin": "Patrick Hanna"
+    },
+    {
+     "rd": 14,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 14,
+     "origin": "Dannie Walker"
+    }
+   ],
+   "James Lombardi": [
+    {
+     "rd": 1,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 2,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 3,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 4,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 5,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 6,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 7,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 8,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 10,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 11,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 12,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 14,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 15,
+     "origin": "James Lombardi"
+    },
+    {
+     "rd": 11,
+     "origin": "Darryl Powell"
+    },
+    {
+     "rd": 15,
+     "origin": "Dannie Walker"
+    }
+   ],
+   "Brian Clemens": [
+    {
+     "rd": 1,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 2,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 3,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 4,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 5,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 6,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 7,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 8,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 9,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 10,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 11,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 13,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 14,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 15,
+     "origin": "Brian Clemens"
+    },
+    {
+     "rd": 9,
+     "origin": "Dannie Walker"
+    }
+   ],
+   "Jon Nairn": [
+    {
+     "rd": 1,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 2,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 3,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 4,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 5,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 6,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 7,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 8,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 9,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 10,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 11,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 12,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 13,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 14,
+     "origin": "Jon Nairn"
+    },
+    {
+     "rd": 6,
+     "origin": "Sean Quincey"
+    },
+    {
+     "rd": 7,
+     "origin": "Kevin Flanagan"
+    },
+    {
+     "rd": 6,
+     "origin": "Dannie Walker"
+    }
+   ],
+   "Kevin Clemens": [
+    {
+     "rd": 1,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 2,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 3,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 4,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 5,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 6,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 7,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 8,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 9,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 10,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 11,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 12,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 13,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 14,
+     "origin": "Kevin Clemens"
+    },
+    {
+     "rd": 15,
+     "origin": "Kevin Clemens"
+    }
+   ],
+   "Ken Tinkham": [
+    {
+     "rd": 1,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 2,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 3,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 4,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 5,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 6,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 7,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 8,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 9,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 10,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 11,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 12,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 13,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 14,
+     "origin": "Ken Tinkham"
+    },
+    {
+     "rd": 15,
+     "origin": "Ken Tinkham"
+    }
+   ]
+  },
+  "transfers": [
+   {
+    "date": "wk7-10",
+    "rd": 6,
+    "origin": "Sean Quincey",
+    "from": "Sean Quincey",
+    "to": "Jon Nairn"
+   },
+   {
+    "date": "wk7-10",
+    "rd": 7,
+    "origin": "Kevin Flanagan",
+    "from": "Kevin Flanagan",
+    "to": "Jon Nairn"
+   },
+   {
+    "date": "wk7-10",
+    "rd": 6,
+    "origin": "Dannie Walker",
+    "from": "Dannie Walker",
+    "to": "Jon Nairn"
+   },
+   {
+    "date": "wk7-10",
+    "rd": 15,
+    "origin": "Jon Nairn",
+    "from": "Jon Nairn",
+    "to": "Dannie Walker"
+   },
+   {
+    "date": "22 Nov",
+    "rd": 8,
+    "origin": "Kevin Flanagan",
+    "from": "Kevin Flanagan",
+    "to": "Dannie Walker"
+   },
+   {
+    "date": "22 Nov",
+    "rd": 12,
+    "origin": "Brian Clemens",
+    "from": "Brian Clemens",
+    "to": "Dannie Walker"
+   },
+   {
+    "date": "22 Nov",
+    "rd": 9,
+    "origin": "Dannie Walker",
+    "from": "Dannie Walker",
+    "to": "Brian Clemens"
+   },
+   {
+    "date": "24 Nov",
+    "rd": 6,
+    "origin": "Eric Counihan",
+    "from": "Eric Counihan",
+    "to": "Sean Quincey"
+   },
+   {
+    "date": "24 Nov",
+    "rd": 4,
+    "origin": "Darryl Powell",
+    "from": "Darryl Powell",
+    "to": "Sean Quincey"
+   },
+   {
+    "date": "24 Nov",
+    "rd": 11,
+    "origin": "Darryl Powell",
+    "from": "Darryl Powell",
+    "to": "James Lombardi"
+   },
+   {
+    "date": "24 Nov",
+    "rd": 13,
+    "origin": "James Lombardi",
+    "from": "James Lombardi",
+    "to": "Darryl Powell"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 14,
+    "origin": "Kevin Flanagan",
+    "from": "Kevin Flanagan",
+    "to": "Patrick Hanna"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 4,
+    "origin": "Patrick Hanna",
+    "from": "Patrick Hanna",
+    "to": "Kevin Flanagan"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 15,
+    "origin": "Dannie Walker",
+    "from": "Dannie Walker",
+    "to": "James Lombardi"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 9,
+    "origin": "James Lombardi",
+    "from": "James Lombardi",
+    "to": "Dannie Walker"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 3,
+    "origin": "Kevin Flanagan",
+    "from": "Kevin Flanagan",
+    "to": "Brian Haas"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 6,
+    "origin": "Kevin Flanagan",
+    "from": "Kevin Flanagan",
+    "to": "Dannie Walker"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 8,
+    "origin": "Kevin Flanagan",
+    "from": "Dannie Walker",
+    "to": "Kevin Flanagan"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 8,
+    "origin": "Patrick Hanna",
+    "from": "Patrick Hanna",
+    "to": "Dannie Walker"
+   },
+   {
+    "date": "25 Nov",
+    "rd": 14,
+    "origin": "Dannie Walker",
+    "from": "Dannie Walker",
+    "to": "Patrick Hanna"
+   }
+  ],
+  "note": "Unchanged since the deadline. 180 picks, every round holds 12."
+ },
+ "waivers": {
+  "top": [
+   {
+    "pos": "TE",
+    "rk": 12,
+    "key": "hunter henry",
+    "ppw": 7.96,
+    "vor": 3.42,
+    "name": "Hunter Henry",
+    "best_gain": 1.51
+   },
+   {
+    "pos": "TE",
+    "rk": 13,
+    "key": "brenton strange",
+    "ppw": 7.73,
+    "vor": 3.19,
+    "name": "Brenton Strange",
+    "best_gain": 1.28
+   },
+   {
+    "pos": "TE",
+    "rk": 17,
+    "key": "pat freiermuth",
+    "ppw": 6.93,
+    "vor": 2.39,
+    "name": "Pat Freiermuth",
+    "best_gain": 0.48
+   },
+   {
+    "pos": "TE",
+    "rk": 18,
+    "key": "tyler higbee",
+    "ppw": 6.76,
+    "vor": 2.22,
+    "name": "Tyler Higbee",
+    "best_gain": 0.31
+   },
+   {
+    "pos": "WR",
+    "rk": 44,
+    "key": "konata mumpfield",
+    "ppw": 10.71,
+    "vor": 2.19,
+    "name": "Konata Mumpfield",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "WR",
+    "rk": 46,
+    "key": "xavier hutchinson",
+    "ppw": 10.61,
+    "vor": 2.09,
+    "name": "Xavier Hutchinson",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "WR",
+    "rk": 48,
+    "key": "ted hurst",
+    "ppw": 10.51,
+    "vor": 2.0,
+    "name": "Ted Hurst",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "WR",
+    "rk": 50,
+    "key": "omar cooper",
+    "ppw": 10.42,
+    "vor": 1.9,
+    "name": "Omar Cooper Jr.",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "WR",
+    "rk": 52,
+    "key": "tank dell",
+    "ppw": 10.33,
+    "vor": 1.81,
+    "name": "Tank Dell",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "TE",
+    "rk": 21,
+    "key": "michael mayer",
+    "ppw": 6.31,
+    "vor": 1.76,
+    "name": "Michael Mayer",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "QB",
+    "rk": 22,
+    "key": "geno smith",
+    "ppw": 16.52,
+    "vor": 1.76,
+    "name": "Geno Smith",
+    "best_gain": 0.0
+   },
+   {
+    "pos": "WR",
+    "rk": 54,
+    "key": "demario douglas",
+    "ppw": 10.24,
+    "vor": 1.73,
+    "name": "Demario Douglas",
+    "best_gain": 0.0
+   }
+  ],
+  "by_pos": {
+   "QB": [
+    {
+     "pos": "QB",
+     "rk": 22,
+     "key": "geno smith",
+     "ppw": 16.52,
+     "vor": 1.76,
+     "name": "Geno Smith",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "QB",
+     "rk": 25,
+     "key": "jacoby brissett",
+     "ppw": 16.17,
+     "vor": 1.41,
+     "name": "Jacoby Brissett",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "QB",
+     "rk": 26,
+     "key": "joe milton",
+     "ppw": 16.06,
+     "vor": 1.3,
+     "name": "Joe Milton",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "QB",
+     "rk": 27,
+     "key": "spencer rattler",
+     "ppw": 15.96,
+     "vor": 1.2,
+     "name": "Spencer Rattler",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "QB",
+     "rk": 28,
+     "key": "malik willis",
+     "ppw": 15.86,
+     "vor": 1.1,
+     "name": "Malik Willis",
+     "best_gain": 0.0
+    }
+   ],
+   "RB": [
+    {
+     "pos": "RB",
+     "rk": 42,
+     "key": "samaje perine",
+     "ppw": 10.21,
+     "vor": 1.69,
+     "name": "Samaje Perine",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "RB",
+     "rk": 45,
+     "key": "jonathon brooks",
+     "ppw": 10.02,
+     "vor": 1.51,
+     "name": "Jonathon Brooks",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "RB",
+     "rk": 51,
+     "key": "audric estime",
+     "ppw": 9.68,
+     "vor": 1.16,
+     "name": "Audric Estime",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "RB",
+     "rk": 52,
+     "key": "emanuel wilson",
+     "ppw": 9.63,
+     "vor": 1.11,
+     "name": "Emanuel Wilson",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "RB",
+     "rk": 53,
+     "key": "tyrone tracy",
+     "ppw": 9.57,
+     "vor": 1.06,
+     "name": "Tyrone Tracy",
+     "best_gain": 0.0
+    }
+   ],
+   "WR": [
+    {
+     "pos": "WR",
+     "rk": 44,
+     "key": "konata mumpfield",
+     "ppw": 10.71,
+     "vor": 2.19,
+     "name": "Konata Mumpfield",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "WR",
+     "rk": 46,
+     "key": "xavier hutchinson",
+     "ppw": 10.61,
+     "vor": 2.09,
+     "name": "Xavier Hutchinson",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "WR",
+     "rk": 48,
+     "key": "ted hurst",
+     "ppw": 10.51,
+     "vor": 2.0,
+     "name": "Ted Hurst",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "WR",
+     "rk": 50,
+     "key": "omar cooper",
+     "ppw": 10.42,
+     "vor": 1.9,
+     "name": "Omar Cooper Jr.",
+     "best_gain": 0.0
+    },
+    {
+     "pos": "WR",
+     "rk": 52,
+     "key": "tank dell",
+     "ppw": 10.33,
+     "vor": 1.81,
+     "name": "Tank Dell",
+     "best_gain": 0.0
+    }
+   ],
+   "TE": [
+    {
+     "pos": "TE",
+     "rk": 12,
+     "key": "hunter henry",
+     "ppw": 7.96,
+     "vor": 3.42,
+     "name": "Hunter Henry",
+     "best_gain": 1.51
+    },
+    {
+     "pos": "TE",
+     "rk": 13,
+     "key": "brenton strange",
+     "ppw": 7.73,
+     "vor": 3.19,
+     "name": "Brenton Strange",
+     "best_gain": 1.28
+    },
+    {
+     "pos": "TE",
+     "rk": 17,
+     "key": "pat freiermuth",
+     "ppw": 6.93,
+     "vor": 2.39,
+     "name": "Pat Freiermuth",
+     "best_gain": 0.48
+    },
+    {
+     "pos": "TE",
+     "rk": 18,
+     "key": "tyler higbee",
+     "ppw": 6.76,
+     "vor": 2.22,
+     "name": "Tyler Higbee",
+     "best_gain": 0.31
+    },
+    {
+     "pos": "TE",
+     "rk": 21,
+     "key": "michael mayer",
+     "ppw": 6.31,
+     "vor": 1.76,
+     "name": "Michael Mayer",
+     "best_gain": 0.0
+    }
+   ],
+   "K": [
+    {
+     "pos": "K",
+     "rk": 10,
+     "key": "cairo santos",
+     "ppw": 9.22,
+     "vor": 1.27,
+     "name": "Cairo Santos",
+     "best_gain": 0.65
+    },
+    {
+     "pos": "K",
+     "rk": 11,
+     "key": "cameron dicker",
+     "ppw": 9.15,
+     "vor": 1.21,
+     "name": "Cameron Dicker",
+     "best_gain": 0.58
+    },
+    {
+     "pos": "K",
+     "rk": 12,
+     "key": "chase mclaughlin",
+     "ppw": 9.09,
+     "vor": 1.15,
+     "name": "Chase McLaughlin",
+     "best_gain": 0.52
+    },
+    {
+     "pos": "K",
+     "rk": 14,
+     "key": "wil lutz",
+     "ppw": 8.99,
+     "vor": 1.04,
+     "name": "Wil Lutz",
+     "best_gain": 0.42
+    },
+    {
+     "pos": "K",
+     "rk": 15,
+     "key": "matt gay",
+     "ppw": 8.94,
+     "vor": 0.99,
+     "name": "Matt Gay",
+     "best_gain": 0.37
+    }
+   ],
+   "D/ST": [
+    {
+     "pos": "D/ST",
+     "rk": 12,
+     "key": "lions d/st",
+     "ppw": 8.25,
+     "vor": 1.43,
+     "name": "Lions",
+     "best_gain": 0.42
+    },
+    {
+     "pos": "D/ST",
+     "rk": 14,
+     "key": "bills d/st",
+     "ppw": 8.09,
+     "vor": 1.28,
+     "name": "Bills",
+     "best_gain": 0.26
+    },
+    {
+     "pos": "D/ST",
+     "rk": 16,
+     "key": "patriots d/st",
+     "ppw": 7.95,
+     "vor": 1.14,
+     "name": "Patriots",
+     "best_gain": 0.12
+    },
+    {
+     "pos": "D/ST",
+     "rk": 17,
+     "key": "jets d/st",
+     "ppw": 7.89,
+     "vor": 1.08,
+     "name": "Jets",
+     "best_gain": 0.06
+    },
+    {
+     "pos": "D/ST",
+     "rk": 20,
+     "key": "saints d/st",
+     "ppw": 7.73,
+     "vor": 0.91,
+     "name": "Saints",
+     "best_gain": 0.0
+    }
+   ]
+  },
+  "note": "REBUILT 22 Dec on the fresh pull. Dalton Kincaid is no longer a free agent - Jon Nairn claimed him. Top FA is now Hunter Henry (TE12, +3.4). KEY FINDING: no free agent improves any of the four live teams at any starting position; the closest is Haas at QB, where Geno Smith (+1.8) is 0.2 BELOW what he already starts. The on-the-wire line on all twelve owner cards was regenerated from this board."
+ },
+ "needs": {
+  "Darryl Powell": {
+   "vor": {
+    "QB": 8.3,
+    "RB": 10.0,
+    "WR": 8.3,
+    "TE": 5.0
+   },
+   "weak": "TE",
+   "surplus": [
+    [
+     4.6,
+     "Parker Washington",
+     "WR",
+     15
+    ],
+    [
+     3.2,
+     "Kyle Monangai",
+     "RB",
+     24
+    ],
+    [
+     2.7,
+     "Kyren Williams",
+     "RB",
+     29
+    ]
+   ]
+  },
+  "Eric Counihan": {
+   "vor": {
+    "QB": 5.8,
+    "RB": 11.9,
+    "WR": 5.1,
+    "TE": 7.5
+   },
+   "weak": "WR",
+   "surplus": [
+    [
+     5.5,
+     "T.J. Hockenson",
+     "TE",
+     6
+    ],
+    [
+     4.5,
+     "Dak Prescott",
+     "QB",
+     8
+    ],
+    [
+     2.9,
+     "Khalil Shakir",
+     "WR",
+     32
+    ]
+   ]
+  },
+  "Brian Clemens": {
+   "vor": {
+    "QB": 7.2,
+    "RB": 7.5,
+    "WR": 5.3,
+    "TE": 8.7
+   },
+   "weak": "WR",
+   "surplus": [
+    [
+     3.0,
+     "Chase Brown",
+     "RB",
+     26
+    ],
+    [
+     2.5,
+     "Adonai Mitchell",
+     "WR",
+     39
+    ],
+    [
+     2.1,
+     "Woody Marks",
+     "RB",
+     36
+    ]
+   ]
+  },
+  "Kevin Flanagan": {
+   "vor": {
+    "QB": 5.3,
+    "RB": 8.9,
+    "WR": 7.1,
+    "TE": 6.7
+   },
+   "weak": "QB",
+   "surplus": [
+    [
+     5.6,
+     "Javonte Williams",
+     "RB",
+     10
+    ],
+    [
+     5.4,
+     "Zach Charbonnet",
+     "RB",
+     11
+    ],
+    [
+     4.8,
+     "Malik Nabers",
+     "WR",
+     14
+    ]
+   ]
+  },
+  "Kevin Clemens": {
+   "vor": {
+    "QB": 3.2,
+    "RB": 8.1,
+    "WR": 5.6,
+    "TE": 4.6
+   },
+   "weak": "QB",
+   "surplus": [
+    [
+     3.6,
+     "Garrett Wilson",
+     "WR",
+     24
+    ],
+    [
+     3.5,
+     "Cam Skattebo",
+     "RB",
+     22
+    ],
+    [
+     2.3,
+     "Bo Nix",
+     "QB",
+     18
+    ]
+   ]
+  },
+  "Brian Haas": {
+   "vor": {
+    "QB": 2.0,
+    "RB": 5.9,
+    "WR": 10.8,
+    "TE": 3.7
+   },
+   "weak": "QB",
+   "surplus": [
+    [
+     2.9,
+     "Bucky Irving",
+     "RB",
+     27
+    ],
+    [
+     2.6,
+     "AJ Barner",
+     "TE",
+     16
+    ],
+    [
+     2.1,
+     "Denzel Boston",
+     "WR",
+     45
+    ]
+   ]
+  },
+  "Sean Quincey": {
+   "vor": {
+    "QB": 10.2,
+    "RB": 5.1,
+    "WR": 3.4,
+    "TE": 4.0
+   },
+   "weak": "WR",
+   "surplus": [
+    [
+     4.2,
+     "Derrick Henry",
+     "RB",
+     17
+    ],
+    [
+     2.8,
+     "Sean Tucker",
+     "RB",
+     28
+    ],
+    [
+     2.8,
+     "Emeka Egbuka",
+     "WR",
+     34
+    ]
+   ]
+  },
+  "Patrick Hanna": {
+   "vor": {
+    "QB": 6.4,
+    "RB": 7.0,
+    "WR": 9.2,
+    "TE": 1.9
+   },
+   "weak": "TE",
+   "surplus": [
+    [
+     4.2,
+     "C.J. Stroud",
+     "QB",
+     9
+    ],
+    [
+     1.8,
+     "Quinshon Judkins",
+     "RB",
+     41
+    ],
+    [
+     1.6,
+     "Germie Bernard",
+     "WR",
+     57
+    ]
+   ]
+  },
+  "Dannie Walker": {
+   "vor": {
+    "QB": 3.7,
+    "RB": 4.0,
+    "WR": 5.0,
+    "TE": 10.8
+   },
+   "weak": "QB",
+   "surplus": [
+    [
+     6.0,
+     "Harold Fannin Jr.",
+     "TE",
+     5
+    ],
+    [
+     2.6,
+     "DK Metcalf",
+     "WR",
+     36
+    ],
+    [
+     2.2,
+     "Sam Darnold",
+     "QB",
+     19
+    ]
+   ]
+  },
+  "James Lombardi": {
+   "vor": {
+    "QB": 4.9,
+    "RB": 4.7,
+    "WR": 6.1,
+    "TE": 2.8
+   },
+   "weak": "TE",
+   "surplus": [
+    [
+     3.7,
+     "Mike Evans",
+     "WR",
+     23
+    ],
+    [
+     3.0,
+     "Bryce Young",
+     "QB",
+     14
+    ],
+    [
+     2.6,
+     "Ollie Gordon II",
+     "RB",
+     30
+    ]
+   ]
+  },
+  "Ken Tinkham": {
+   "vor": {
+    "QB": 2.5,
+    "RB": 4.3,
+    "WR": 6.4,
+    "TE": 3.0
+   },
+   "weak": "QB",
+   "surplus": [
+    [
+     2.6,
+     "Jaylen Waddle",
+     "WR",
+     37
+    ],
+    [
+     2.5,
+     "Travis Etienne Jr.",
+     "RB",
+     31
+    ],
+    [
+     2.4,
+     "Tre Tucker",
+     "WR",
+     40
+    ]
+   ]
+  },
+  "Jon Nairn": {
+   "vor": {
+    "QB": 3.4,
+    "RB": 3.1,
+    "WR": 4.0,
+    "TE": 4.3
+   },
+   "weak": "RB",
+   "surplus": [
+    [
+     2.8,
+     "Kirk Cousins",
+     "QB",
+     15
+    ],
+    [
+     2.4,
+     "Jordan Mason",
+     "RB",
+     33
+    ],
+    [
+     2.4,
+     "Aaron Jones Sr.",
+     "RB",
+     32
+    ]
+   ]
+  }
+ },
+ "guide": {
+  "live_url": "https://squincey881.github.io/skillz-2026/",
+  "repo": "squincey881/skillz-2026",
+  "file": "index.html",
+  "raw_url": "https://raw.githubusercontent.com/squincey881/skillz-2026/main/index.html",
+  "commit": "c3e5755",
+  "bytes": 2014352,
+  "headline": "The Real Final Comes a Week Early",
+  "section_order": [
+   "front",
+   "fiction",
+   "ros",
+   "week",
+   "teams",
+   "evaluator",
+   "rules",
+   "draft26",
+   "record",
+   "archive",
+   "setup",
+   "coda",
+   "method"
+  ],
+  "section_order_note": "Sean reordered on 22 Dec so the Fiction Desk is reachable off the front page: 01 fiction, 02 rest of season, 03 season so far, 04 twelve owners. The nav is hand-ordered by data-go id and must be reordered to match. Numbered cross-references (\"from 03\") break silently.",
+  "contents": {
+   "illustrations": 4,
+   "interviews": 2,
+   "sections": 13,
+   "narration": {
+    "dispatch": 9,
+    "story": 9,
+    "fiction": 49
+   }
+  },
+  "style_rules": "Figures as numerals, never words (the fiction desk included); ordinary counting prose stays English. Probabilities are named, not called \"numbers\" - use \"title odds\" or \"chance of winning the title\". The 119.4-type figure is labelled \"projected points a week\" on first use per section; column header \"Proj. pts/wk\". Stories lead with the person, not the statistic. Vary descriptors for whoever the model rates last. Every copy change goes into gen/*.py as well as the output, or the next rebuild reverts it.",
+  "verify_rule": "Recompute every comparative claim (\"more than X\", \"highest\", \"lowest of the N\", \"Nth in the league\", \"only man who\") against this file before publishing. Five such claims were wrong this session, four of them already live. The stale-copy sweep does not catch them."
+ },
+ "final_standings_order": [
+  "Darryl Powell",
+  "Brian Haas",
+  "Kevin Flanagan",
+  "Eric Counihan",
+  "Brian Clemens",
+  "Kevin Clemens",
+  "Sean Quincey",
+  "Patrick Hanna",
+  "Dannie Walker",
+  "James Lombardi",
+  "Ken Tinkham",
+  "Jon Nairn"
+ ],
+ "playoffs": {
+  "seeds": [
+   "Darryl Powell",
+   "Brian Haas",
+   "Kevin Flanagan",
+   "Eric Counihan",
+   "Brian Clemens",
+   "Kevin Clemens"
+  ],
+  "bracket": "g(g(s0,g(s3,s4)),g(s1,g(s2,s5)))",
+  "weeks": [
+   15,
+   16,
+   17
+  ],
+  "wk15_results": [
+   {
+    "win": "Kevin Clemens",
+    "ws": 132.4,
+    "lose": "Kevin Flanagan",
+    "ls": 106.0,
+    "note": "6 seed beat the 2nd favourite; Flanagan wasted 52.0 (optimal 158.0), lost by 26.4"
+   },
+   {
+    "win": "Eric Counihan",
+    "ws": 149.4,
+    "lose": "Brian Clemens",
+    "ls": 98.5,
+    "note": "highest score of the week by 17; Counihan wasted only 15.9"
+   }
+  ],
+  "wk15_byes": {
+   "Darryl Powell": 90.9,
+   "Brian Haas": 93.8,
+   "note": "both byes outscored by all four teams that played"
+  },
+  "semis": [
+   [
+    "Darryl Powell",
+    "Eric Counihan"
+   ],
+   [
+    "Brian Haas",
+    "Kevin Clemens"
+   ]
+  ],
+  "odds_title": {
+   "Darryl Powell": 42.7,
+   "Eric Counihan": 23.4,
+   "Brian Haas": 19.4,
+   "Kevin Clemens": 14.4
+  },
+  "odds_final": {
+   "Darryl Powell": 60.9,
+   "Eric Counihan": 39.1,
+   "Brian Haas": 54.3,
+   "Kevin Clemens": 45.7
+  },
+  "odds_third": {
+   "Darryl Powell": 27.5,
+   "Eric Counihan": 36.7,
+   "Brian Haas": 17.5,
+   "Kevin Clemens": 18.4
+  },
+  "n": 20000,
+  "powell_note": "38.7% -> 42.7% WITHOUT PLAYING: the 2nd and 3rd strongest rosters (Flanagan 111.0, B. Clemens 108.8) both went out. On the fresh ranks Counihan (110.4) is now clearly 2nd at 23.4% despite drawing Powell; Haas (103.9) is 19.4% with the easier tie. They were level at ~20.8/20.9 on the stale pull."
+ },
+ "edition": "week16-monday",
+ "playoff_high_points": {
+  "prize": 50,
+  "weeks": [
+   15,
+   16,
+   17
+  ],
+  "eligibility": "ALL TWELVE TEAMS. The league rules say \"the team that has the most points during the 3-week stretch of the playoffs will win $50\" with no eligibility restriction - the flavour text is addressed to non-playoff teams but the rule is not, and past winners include Darryl Powell in 2020 and 2021. Sean confirmed this directly on 22 Dec. A previous build wrongly simulated only the six eliminated teams and had Hanna as a 62.6% favourite; he is 13.6%.",
+  "banked_wk15": {
+   "Sean Quincey": 108.2,
+   "Brian Haas": 93.8,
+   "Dannie Walker": 82.6,
+   "Kevin Flanagan": 106.0,
+   "Darryl Powell": 90.9,
+   "Eric Counihan": 149.4,
+   "Patrick Hanna": 127.0,
+   "James Lombardi": 68.0,
+   "Brian Clemens": 98.5,
+   "Jon Nairn": 62.6,
+   "Kevin Clemens": 132.4,
+   "Ken Tinkham": 96.4
+  },
+  "odds": {
+   "Eric Counihan": 51.2,
+   "Patrick Hanna": 13.6,
+   "Kevin Clemens": 10.1,
+   "Darryl Powell": 8.1,
+   "Kevin Flanagan": 7.6,
+   "Brian Clemens": 3.7,
+   "Sean Quincey": 3.3,
+   "Brian Haas": 1.5,
+   "Dannie Walker": 0.4,
+   "Ken Tinkham": 0.4,
+   "James Lombardi": 0.1,
+   "Jon Nairn": 0.0
+  },
+  "schedule_note": "Verified against ESPN mMatchup on 22 Dec: Week 16 has SIX matchups and no byes, so all twelve teams play. Wk16: Powell v Counihan and Haas v K. Clemens (semis), Flanagan v B. Clemens (the two beaten quarter-finalists), Hanna v Walker, Quincey v Tinkham, Lombardi v Nairn. Week 17 not yet posted by ESPN.",
+  "note": "Counihan 51.2% - he banked the highest score of the round (149.4) and holds the second-best roster, so he chases the title and the $50 at once. Hanna leads the eliminated teams on 127.0 but is only 13.6%.",
+  "generator": "/home/claude/w16/php_all.py",
+  "banked_wk15_wk16": {
+   "Sean Quincey": 213.2,
+   "Brian Haas": 220.3,
+   "Dannie Walker": 155.6,
+   "Kevin Flanagan": 168.7,
+   "Darryl Powell": 175.5,
+   "Eric Counihan": 218.8,
+   "Patrick Hanna": 223.1,
+   "James Lombardi": 157.0,
+   "Brian Clemens": 173.3,
+   "Jon Nairn": 158.3,
+   "Kevin Clemens": 208.0,
+   "Ken Tinkham": 167.8
+  },
+  "provisional_for": [
+   "Brian Clemens",
+   "Eric Counihan",
+   "Kevin Clemens",
+   "Kevin Flanagan"
+  ]
+ },
+ "wk16_detail": {
+  "Sean Quincey": {
+   "score": 105,
+   "optimal": 148.1,
+   "wasted": 43.1,
+   "unplayed": [],
+   "top": [
+    [
+     "Josh Allen",
+     37
+    ],
+    [
+     "Tyler Warren",
+     17.8
+    ],
+    [
+     "Blake Corum",
+     14
+    ]
+   ],
+   "bench_best": [
+    [
+     "Caleb Douglas",
+     25
+    ],
+    [
+     "Sean Tucker",
+     23.4
+    ]
+   ],
+   "players": [
+    [
+     "Derrick Henry",
+     0.4,
+     0
+    ],
+    [
+     "Bhayshul Tuten",
+     11.5,
+     1
+    ],
+    [
+     "Emeka Egbuka",
+     18.9,
+     0
+    ],
+    [
+     "Josh Allen",
+     37,
+     1
+    ],
+    [
+     "Ka'imi Fairbairn",
+     5,
+     1
+    ],
+    [
+     "Jordyn Tyson",
+     11.6,
+     0
+    ],
+    [
+     "Stefon Diggs",
+     1.2,
+     0
+    ],
+    [
+     "KC Concepcion",
+     4,
+     0
+    ],
+    [
+     "Blake Corum",
+     14,
+     1
+    ],
+    [
+     "Caleb Douglas",
+     25,
+     0
+    ],
+    [
+     "Tyler Warren",
+     17.8,
+     1
+    ],
+    [
+     "Bears D/ST",
+     7,
+     1
+    ],
+    [
+     "Sean Tucker",
+     23.4,
+     0
+    ],
+    [
+     "Harrison Wallace III",
+     7,
+     1
+    ],
+    [
+     "Elic Ayomanor",
+     5.7,
+     1
+    ]
+   ]
+  },
+  "Brian Haas": {
+   "score": 126.5,
+   "optimal": 144.9,
+   "wasted": 18.4,
+   "unplayed": [],
+   "top": [
+    [
+     "Jaxon Smith-Njigba",
+     25.7
+    ],
+    [
+     "Pat Bryant",
+     25.1
+    ],
+    [
+     "Baker Mayfield",
+     18.1
+    ]
+   ],
+   "bench_best": [
+    [
+     "Justin Herbert",
+     23.9
+    ],
+    [
+     "Denzel Boston",
+     16.4
+    ]
+   ],
+   "players": [
+    [
+     "Justin Jefferson",
+     8.9,
+     1
+    ],
+    [
+     "Bucky Irving",
+     0,
+     0
+    ],
+    [
+     "Brian Thomas Jr.",
+     3,
+     0
+    ],
+    [
+     "Tony Pollard",
+     18,
+     1
+    ],
+    [
+     "Jaxon Smith-Njigba",
+     25.7,
+     1
+    ],
+    [
+     "Colston Loveland",
+     3.7,
+     1
+    ],
+    [
+     "Denzel Boston",
+     16.4,
+     0
+    ],
+    [
+     "Evan McPherson",
+     13,
+     1
+    ],
+    [
+     "Harrison Butker",
+     0,
+     0
+    ],
+    [
+     "Chiefs D/ST",
+     14,
+     1
+    ],
+    [
+     "Justin Herbert",
+     23.9,
+     0
+    ],
+    [
+     "Pat Bryant",
+     25.1,
+     1
+    ],
+    [
+     "Baker Mayfield",
+     18.1,
+     1
+    ],
+    [
+     "AJ Barner",
+     8.8,
+     0
+    ]
+   ]
+  },
+  "Dannie Walker": {
+   "score": 73,
+   "optimal": 92.2,
+   "wasted": 19.2,
+   "unplayed": [],
+   "top": [
+    [
+     "Brock Bowers",
+     14.5
+    ],
+    [
+     "RJ Harvey",
+     10.7
+    ],
+    [
+     "Cam Ward",
+     10.5
+    ]
+   ],
+   "bench_best": [
+    [
+     "Justice Hill",
+     19.8
+    ],
+    [
+     "Sam Darnold",
+     14.8
+    ]
+   ],
+   "players": [
+    [
+     "Omarion Hampton",
+     9.8,
+     1
+    ],
+    [
+     "Rico Dowdle",
+     3.6,
+     0
+    ],
+    [
+     "Broncos D/ST",
+     8,
+     1
+    ],
+    [
+     "Brock Bowers",
+     14.5,
+     1
+    ],
+    [
+     "Nico Collins",
+     2.8,
+     1
+    ],
+    [
+     "Ladd McConkey",
+     7.7,
+     0
+    ],
+    [
+     "Cam Ward",
+     10.5,
+     1
+    ],
+    [
+     "Josh Downs",
+     5.2,
+     0
+    ],
+    [
+     "Courtland Sutton",
+     1.3,
+     0
+    ],
+    [
+     "Harold Fannin Jr.",
+     8.4,
+     0
+    ],
+    [
+     "Justice Hill",
+     19.8,
+     0
+    ],
+    [
+     "RJ Harvey",
+     10.7,
+     1
+    ],
+    [
+     "Sam Darnold",
+     14.8,
+     0
+    ],
+    [
+     "DK Metcalf",
+     6.7,
+     1
+    ],
+    [
+     "Jason Sanders",
+     10,
+     1
+    ]
+   ]
+  },
+  "Kevin Flanagan": {
+   "score": 62.7,
+   "optimal": 84.5,
+   "wasted": 21.8,
+   "unplayed": [
+    "WR Malik Nabers",
+    "TE Isaiah Likely"
+   ],
+   "top": [
+    [
+     "Trevor Lawrence",
+     19
+    ],
+    [
+     "Kenneth Walker III",
+     15.6
+    ],
+    [
+     "Bengals D/ST",
+     11
+    ]
+   ],
+   "bench_best": [
+    [
+     "Braelon Allen",
+     22.5
+    ],
+    [
+     "Caleb Williams",
+     10.6
+    ]
+   ],
+   "players": [
+    [
+     "Drake London",
+     0,
+     0
+    ],
+    [
+     "Kenneth Walker III",
+     15.6,
+     1
+    ],
+    [
+     "Caleb Williams",
+     10.6,
+     0
+    ],
+    [
+     "Zach Charbonnet",
+     0,
+     0
+    ],
+    [
+     "Trevor Lawrence",
+     19,
+     1
+    ],
+    [
+     "Jonah Coleman",
+     6.7,
+     0
+    ],
+    [
+     "Bengals D/ST",
+     11,
+     1
+    ],
+    [
+     "Braelon Allen",
+     22.5,
+     0
+    ],
+    [
+     "Jordan Addison",
+     4.7,
+     0
+    ],
+    [
+     "Christian Watson",
+     7.7,
+     1
+    ],
+    [
+     "Javonte Williams",
+     5.4,
+     1
+    ],
+    [
+     "Spencer Shrader",
+     4,
+     1
+    ],
+    [
+     "Packers D/ST",
+     6,
+     0
+    ]
+   ]
+  },
+  "Darryl Powell": {
+   "score": 84.6,
+   "optimal": 123.2,
+   "wasted": 38.6,
+   "unplayed": [],
+   "top": [
+    [
+     "Joe Burrow",
+     30.3
+    ],
+    [
+     "Jonathan Taylor",
+     13
+    ],
+    [
+     "CeeDee Lamb",
+     9.2
+    ]
+   ],
+   "bench_best": [
+    [
+     "Samaje Perine",
+     33.1
+    ],
+    [
+     "Shedeur Sanders",
+     18.9
+    ]
+   ],
+   "players": [
+    [
+     "Joe Burrow",
+     30.3,
+     1
+    ],
+    [
+     "Parker Washington",
+     0.9,
+     1
+    ],
+    [
+     "CeeDee Lamb",
+     9.2,
+     1
+    ],
+    [
+     "Jonathan Taylor",
+     13,
+     1
+    ],
+    [
+     "Travis Kelce",
+     9,
+     1
+    ],
+    [
+     "Seahawks D/ST",
+     9,
+     1
+    ],
+    [
+     "Kyle Monangai",
+     7.3,
+     0
+    ],
+    [
+     "Will Reichard",
+     6,
+     1
+    ],
+    [
+     "Kyren Williams",
+     7.6,
+     0
+    ],
+    [
+     "Christian McCaffrey",
+     7.2,
+     1
+    ],
+    [
+     "Shedeur Sanders",
+     18.9,
+     0
+    ],
+    [
+     "Jakobi Meyers",
+     13.6,
+     0
+    ],
+    [
+     "Raheim Sanders",
+     0.9,
+     0
+    ],
+    [
+     "Samaje Perine",
+     33.1,
+     0
+    ]
+   ]
+  },
+  "Eric Counihan": {
+   "score": 69.4,
+   "optimal": 123.6,
+   "wasted": 54.2,
+   "unplayed": [
+    "RB Jahmyr Gibbs",
+    "WR Jameson Williams",
+    "QB Jared Goff"
+   ],
+   "top": [
+    [
+     "Khalil Shakir",
+     22.8
+    ],
+    [
+     "Cam Little",
+     18
+    ],
+    [
+     "Chris Olave",
+     15.4
+    ]
+   ],
+   "bench_best": [
+    [
+     "Dak Prescott",
+     28.4
+    ],
+    [
+     "Marvin Harrison Jr.",
+     15.6
+    ]
+   ],
+   "players": [
+    [
+     "Dak Prescott",
+     28.4,
+     0
+    ],
+    [
+     "Breece Hall",
+     7,
+     0
+    ],
+    [
+     "Chris Olave",
+     15.4,
+     1
+    ],
+    [
+     "Texans D/ST",
+     10,
+     1
+    ],
+    [
+     "Cam Little",
+     18,
+     1
+    ],
+    [
+     "T.J. Hockenson",
+     6.4,
+     0
+    ],
+    [
+     "Khalil Shakir",
+     22.8,
+     1
+    ],
+    [
+     "Emmett Johnson",
+     4.3,
+     0
+    ],
+    [
+     "Trey McBride",
+     3.2,
+     1
+    ],
+    [
+     "Marvin Harrison Jr.",
+     15.6,
+     0
+    ],
+    [
+     "Commanders D/ST",
+     10,
+     0
+    ]
+   ]
+  },
+  "Patrick Hanna": {
+   "score": 96.1,
+   "optimal": 111.2,
+   "wasted": 15.1,
+   "unplayed": [],
+   "top": [
+    [
+     "Ashton Jeanty",
+     25.7
+    ],
+    [
+     "Jordan Love",
+     21.9
+    ],
+    [
+     "Chuba Hubbard",
+     19.7
+    ]
+   ],
+   "bench_best": [
+    [
+     "C.J. Stroud",
+     19
+    ],
+    [
+     "Panthers D/ST",
+     19
+    ]
+   ],
+   "players": [
+    [
+     "Ja'Marr Chase",
+     11.5,
+     1
+    ],
+    [
+     "Dallas Goedert",
+     5.4,
+     0
+    ],
+    [
+     "J.K. Dobbins",
+     9.4,
+     0
+    ],
+    [
+     "Xavier Worthy",
+     0.2,
+     0
+    ],
+    [
+     "Chuba Hubbard",
+     19.7,
+     1
+    ],
+    [
+     "Jordan Love",
+     21.9,
+     1
+    ],
+    [
+     "Quinshon Judkins",
+     4.5,
+     0
+    ],
+    [
+     "C.J. Stroud",
+     19,
+     0
+    ],
+    [
+     "Panthers D/ST",
+     19,
+     0
+    ],
+    [
+     "Vikings D/ST",
+     7,
+     1
+    ],
+    [
+     "Germie Bernard",
+     6.8,
+     0
+    ],
+    [
+     "Mike Gesicki",
+     7.6,
+     1
+    ],
+    [
+     "Luther Burden III",
+     3.7,
+     1
+    ],
+    [
+     "Ashton Jeanty",
+     25.7,
+     1
+    ],
+    [
+     "Chris Boswell",
+     -1,
+     1
+    ]
+   ]
+  },
+  "James Lombardi": {
+   "score": 89,
+   "optimal": 92.9,
+   "wasted": 3.9,
+   "unplayed": [],
+   "top": [
+    [
+     "D'Andre Swift",
+     21
+    ],
+    [
+     "Patrick Mahomes",
+     19.5
+    ],
+    [
+     "Ollie Gordon II",
+     14.3
+    ]
+   ],
+   "bench_best": [
+    [
+     "Bryce Young",
+     16.9
+    ],
+    [
+     "Tyler Allgeier",
+     14.5
+    ]
+   ],
+   "players": [
+    [
+     "D'Andre Swift",
+     21,
+     1
+    ],
+    [
+     "DeVonta Smith",
+     5.9,
+     1
+    ],
+    [
+     "Rhamondre Stevenson",
+     6.4,
+     0
+    ],
+    [
+     "Zay Flowers",
+     8.4,
+     1
+    ],
+    [
+     "Jaguars D/ST",
+     6,
+     0
+    ],
+    [
+     "Buccaneers D/ST",
+     13,
+     1
+    ],
+    [
+     "Chig Okonkwo",
+     3.6,
+     0
+    ],
+    [
+     "Dylan Sampson",
+     6.6,
+     0
+    ],
+    [
+     "Patrick Mahomes",
+     19.5,
+     1
+    ],
+    [
+     "Mike Evans",
+     0,
+     0
+    ],
+    [
+     "Ollie Gordon II",
+     14.3,
+     1
+    ],
+    [
+     "Bryce Young",
+     16.9,
+     0
+    ],
+    [
+     "Tyler Allgeier",
+     14.5,
+     0
+    ],
+    [
+     "Trey Smack",
+     7,
+     1
+    ],
+    [
+     "Tommy Tremble",
+     -0.1,
+     1
+    ]
+   ]
+  },
+  "Brian Clemens": {
+   "score": 74.8,
+   "optimal": 78.4,
+   "wasted": 3.6,
+   "unplayed": [
+    "K Jake Bates"
+   ],
+   "top": [
+    [
+     "George Pickens",
+     26.3
+    ],
+    [
+     "Browns D/ST",
+     17
+    ],
+    [
+     "DJ Moore",
+     14.5
+    ]
+   ],
+   "bench_best": [
+    [
+     "Mark Andrews",
+     6.4
+    ],
+    [
+     "Michael Pittman Jr.",
+     0.9
+    ]
+   ],
+   "players": [
+    [
+     "Bijan Robinson",
+     0,
+     0
+    ],
+    [
+     "Chase Brown",
+     0,
+     1
+    ],
+    [
+     "DJ Moore",
+     14.5,
+     1
+    ],
+    [
+     "Carnell Tate",
+     0,
+     0
+    ],
+    [
+     "George Pickens",
+     26.3,
+     1
+    ],
+    [
+     "George Kittle",
+     3.7,
+     1
+    ],
+    [
+     "Brock Purdy",
+     4.4,
+     1
+    ],
+    [
+     "Woody Marks",
+     8.9,
+     1
+    ],
+    [
+     "Ryan Flournoy",
+     0,
+     0
+    ],
+    [
+     "Michael Pittman Jr.",
+     0.9,
+     0
+    ],
+    [
+     "Mark Andrews",
+     6.4,
+     0
+    ],
+    [
+     "Adonai Mitchell",
+     0,
+     0
+    ],
+    [
+     "Browns D/ST",
+     17,
+     1
+    ]
+   ]
+  },
+  "Jon Nairn": {
+   "score": 95.7,
+   "optimal": 110.2,
+   "wasted": 14.5,
+   "unplayed": [],
+   "top": [
+    [
+     "Jacory Croskey-Merritt",
+     23.7
+    ],
+    [
+     "Anthony Richardson Sr.",
+     20.3
+    ],
+    [
+     "Keenan Allen",
+     11.4
+    ]
+   ],
+   "bench_best": [
+    [
+     "Antonio Williams",
+     21.8
+    ],
+    [
+     "Kirk Cousins",
+     15.6
+    ]
+   ],
+   "players": [
+    [
+     "Deebo Samuel Sr.",
+     0,
+     0
+    ],
+    [
+     "Kaelon Black",
+     1,
+     0
+    ],
+    [
+     "Keenan Allen",
+     11.4,
+     1
+    ],
+    [
+     "Kirk Cousins",
+     15.6,
+     0
+    ],
+    [
+     "Aaron Jones Sr.",
+     11,
+     1
+    ],
+    [
+     "Jalen Coker",
+     12.3,
+     0
+    ],
+    [
+     "Jordan Mason",
+     7.5,
+     0
+    ],
+    [
+     "Jacory Croskey-Merritt",
+     23.7,
+     1
+    ],
+    [
+     "Rome Odunze",
+     8.6,
+     1
+    ],
+    [
+     "Antonio Williams",
+     21.8,
+     0
+    ],
+    [
+     "Anthony Richardson Sr.",
+     20.3,
+     1
+    ],
+    [
+     "Chargers D/ST",
+     8,
+     1
+    ],
+    [
+     "Matt Gay",
+     10,
+     1
+    ],
+    [
+     "Hunter Henry",
+     2.7,
+     1
+    ],
+    [
+     "Jordan Watkins",
+     0,
+     0
+    ]
+   ]
+  },
+  "Kevin Clemens": {
+   "score": 75.6,
+   "optimal": 113.4,
+   "wasted": 37.8,
+   "unplayed": [
+    "TE Sam LaPorta",
+    "RB Cam Skattebo"
+   ],
+   "top": [
+    [
+     "Bo Nix",
+     26.5
+    ],
+    [
+     "Tetairoa McMillan",
+     19.7
+    ],
+    [
+     "James Cook III",
+     11.6
+    ]
+   ],
+   "bench_best": [
+    [
+     "Garrett Wilson",
+     25.1
+    ],
+    [
+     "Jayden Daniels",
+     17.2
+    ]
+   ],
+   "players": [
+    [
+     "James Cook III",
+     11.6,
+     1
+    ],
+    [
+     "Tetairoa McMillan",
+     19.7,
+     1
+    ],
+    [
+     "Tee Higgins",
+     6.8,
+     1
+    ],
+    [
+     "Jayden Daniels",
+     17.2,
+     0
+    ],
+    [
+     "Bo Nix",
+     26.5,
+     1
+    ],
+    [
+     "Jaylen Warren",
+     3.6,
+     0
+    ],
+    [
+     "Rams D/ST",
+     1,
+     1
+    ],
+    [
+     "Makai Lemon",
+     5.4,
+     0
+    ],
+    [
+     "Garrett Wilson",
+     25.1,
+     0
+    ],
+    [
+     "Jason Myers",
+     10,
+     1
+    ],
+    [
+     "Juwan Johnson",
+     12.7,
+     0
+    ],
+    [
+     "Tyler Bass",
+     5,
+     0
+    ]
+   ]
+  },
+  "Ken Tinkham": {
+   "score": 71.4,
+   "optimal": 84,
+   "wasted": 12.6,
+   "unplayed": [],
+   "top": [
+    [
+     "Rashee Rice",
+     15.6
+    ],
+    [
+     "Matthew Golden",
+     14.5
+    ],
+    [
+     "Fernando Mendoza",
+     13.6
+    ]
+   ],
+   "bench_best": [
+    [
+     "Alvin Kamara",
+     9.8
+    ],
+    [
+     "Jaylen Waddle",
+     7.4
+    ]
+   ],
+   "players": [
+    [
+     "Saquon Barkley",
+     0,
+     1
+    ],
+    [
+     "Rashee Rice",
+     15.6,
+     1
+    ],
+    [
+     "Kyle Pitts Sr.",
+     5.1,
+     1
+    ],
+    [
+     "Matthew Golden",
+     14.5,
+     1
+    ],
+    [
+     "Josh Jacobs",
+     4.6,
+     1
+    ],
+    [
+     "Brandon Aubrey",
+     8,
+     1
+    ],
+    [
+     "Steelers D/ST",
+     10,
+     1
+    ],
+    [
+     "Travis Etienne Jr.",
+     6.2,
+     0
+    ],
+    [
+     "Matthew Stafford",
+     5.5,
+     0
+    ],
+    [
+     "Mike Washington Jr.",
+     3.2,
+     0
+    ],
+    [
+     "Tre Tucker",
+     1.3,
+     0
+    ],
+    [
+     "Alvin Kamara",
+     9.8,
+     0
+    ],
+    [
+     "Darren Waller",
+     0,
+     0
+    ],
+    [
+     "Jaylen Waddle",
+     7.4,
+     0
+    ],
+    [
+     "Fernando Mendoza",
+     13.6,
+     1
+    ]
+   ]
+  },
+  "_note": "Week 16. Provisional for teams with unplayed starters (Brian Clemens, Eric Counihan, Kevin Clemens, Kevin Flanagan) — the Detroit and NY Giants players had not kicked off when this was recorded."
+ }
+}

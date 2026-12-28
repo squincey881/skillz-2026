@@ -1,0 +1,10 @@
+{
+  "_what_this_is": "League-history figures that predate the projection model and therefore appear in no state file. The verifier treats these as facts so the record book stops registering as untraceable.",
+  "_what_a_pin_proves": "Nothing about whether the number was right when first published. It freezes the currently published value so that any FUTURE silent drift fails the build. If one of these is wrong today, it is wrong and pinned; confirm against League History on ESPN before trusting it.",
+  "_seeded": "2026-12-28, from the figures published in index.html at commit 67e1e85",
+  "figures": {
+    "1777.8": "Kevin Flanagan, 2021 regular season - highest regular-season total in league history",
+    "617.7":  "History Makers playoff aggregate, winning side",
+    "617.6":  "History Makers playoff aggregate, losing side"
+  }
+}
