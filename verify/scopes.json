@@ -1,8 +1,48 @@
 {
   "_note": "Named sets the prose refers to. Update at each rebuild; the verifier reads these to evaluate scoped superlatives.",
   "league": null,
-  "playoff_six": ["Darryl Powell","Brian Haas","Kevin Flanagan","Eric Counihan","Brian Clemens","Kevin Clemens"],
-  "alive_w16": ["Darryl Powell","Brian Haas","Eric Counihan","Kevin Clemens"],
-  "alive_w17": ["Brian Haas","Eric Counihan"],
-  "eliminated_w16": ["Sean Quincey","Dannie Walker","Kevin Flanagan","Patrick Hanna","James Lombardi","Brian Clemens","Jon Nairn","Ken Tinkham"]
+  "playoff_six": [
+    "Darryl Powell",
+    "Brian Haas",
+    "Kevin Flanagan",
+    "Eric Counihan",
+    "Brian Clemens",
+    "Kevin Clemens"
+  ],
+  "alive_w16": [
+    "Darryl Powell",
+    "Brian Haas",
+    "Eric Counihan",
+    "Kevin Clemens"
+  ],
+  "alive_w17": [
+    "Brian Haas",
+    "Eric Counihan"
+  ],
+  "eliminated_w16": [
+    "Sean Quincey",
+    "Dannie Walker",
+    "Kevin Flanagan",
+    "Patrick Hanna",
+    "James Lombardi",
+    "Brian Clemens",
+    "Jon Nairn",
+    "Ken Tinkham"
+  ],
+  "eliminated_w17": [
+    "Darryl Powell",
+    "Kevin Clemens",
+    "Kevin Flanagan",
+    "Brian Clemens",
+    "Sean Quincey",
+    "Dannie Walker",
+    "Patrick Hanna",
+    "James Lombardi",
+    "Jon Nairn",
+    "Ken Tinkham"
+  ],
+  "finalists": [
+    "Brian Haas",
+    "Eric Counihan"
+  ]
 }

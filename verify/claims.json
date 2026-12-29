@@ -1,0 +1,30 @@
+{
+  "_what": "Explicit assertions the Week 17 generators make that passes 1-2 cannot evaluate: two-name comparisons and league-wide superlatives. Each was recomputed by hand against the state before publishing.",
+  "_week": 17,
+  "claims": [
+    {"owner":"Eric Counihan","metric":"pf16","op":">","value":1897.6,
+     "text":"Counihan has scored more points across the 16 weeks than any other team, Powell included"},
+    {"owner":"Darryl Powell","metric":"pf16","op":"==","value":1897.6,
+     "text":"Powell's 16-week total, the second highest in the league"},
+    {"owner":"Eric Counihan","metric":"ppw","op":">","value":103.4,
+     "text":"Counihan is rated above Haas in the final: 109.9 against 103.4"},
+    {"owner":"Brian Haas","metric":"ppw","op":"==","value":103.4,
+     "text":"Haas 103.4 projected points a week, sixth of 12"},
+    {"owner":"Darryl Powell","metric":"ppw","op":">","value":110.5,
+     "text":"Powell still owns the strongest roster in the league at 118.8, above Flanagan's 110.5"},
+    {"owner":"Eric Counihan","metric":"champ","op":">","value":42.1,
+     "text":"Counihan is the favourite in the final at 57.9% against 42.1%"},
+    {"owner":"Eric Counihan","metric":"phptotal","op":">","value":223.1,
+     "text":"Counihan leads Playoff High Points on 271.7, ahead of Hanna on 223.1"},
+    {"owner":"Eric Counihan","metric":"php","op":">","value":4.0,
+     "text":"Counihan 90.4% for the $50, Hanna next at 4.0%"},
+    {"owner":"Sean Quincey","metric":"phptotal","op":"==","value":213.2,
+     "text":"Quincey fifth in Playoff High Points on 213.2"},
+    {"owner":"Brian Haas","metric":"w16","op":">","value":122.3,
+     "text":"Haas's 126.5 was the highest score of Week 16, above Counihan's 122.3"},
+    {"owner":"Darryl Powell","metric":"w16","op":"<","value":90.9,
+     "text":"Powell's 84.6 in Week 16 was below his own Week 15 bye score of 90.9"},
+    {"owner":"Jon Nairn","metric":"ppw","op":"<","value":94.6,
+     "text":"Nairn is the lowest-rated roster in the league, below Tinkham's 94.6"}
+  ]
+}
