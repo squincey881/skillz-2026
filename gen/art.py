@@ -30,3 +30,10 @@ HAAS = dict(
 
 def counihan(): return fig(**COUNIHAN)
 def haas():     return fig(**HAAS)
+
+LEAD = dict(
+    filename='front_w17_ladder.jpg', cls='illo',
+    alt=('Illustration: in a trophy room a man on a low stool stretches for a second trophy on a high shelf, '
+         'a few inches out of reach, while another man strolls out of the door with the ladder'),
+    caption=('So close, and Eric has the ladder &middot; Powell and Counihan &middot; illustration, not a photograph'))
+def lead(): return fig(**LEAD)

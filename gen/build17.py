@@ -41,6 +41,7 @@ lead=re.sub(r'alt="[^"]*"',
 # (The old path carried Powell's portrait forward into interview 1 with a dated
 #  look-back caption, because delivery failed that run. It no longer applies.)
 import art as artmod
+lead=artmod.lead()   # new lead art, 29 Dec
 fig1=artmod.counihan()
 fig2=artmod.haas()
 
