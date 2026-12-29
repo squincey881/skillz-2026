@@ -36,18 +36,13 @@ lead=re.sub(r'alt="[^"]*"',
   'alt="Illustration: a long hall split by a shaft of light, with two pairs of men on either side, '
   'each pair gripping one another by the forearms and straining against each other"', lead)
 
-a,b=region('FICTION'); fic=s[a:b]
-figs=re.findall(r'<figure class="illo ficillo"><img src="data:image/jpeg;base64,[A-Za-z0-9+/=]+"[^>]*>'
-                r'<figcaption>.*?</figcaption></figure>', fic, re.S)
-def recap_fig(f, alt, cap):
-    f=re.sub(r'<figcaption>.*?</figcaption>','<figcaption>%s</figcaption>'%cap,f,flags=re.S)
-    return re.sub(r'alt="[^"]*"','alt="%s"'%alt,f)
-# Powell's portrait now illustrates the man who sat and watched; K. Clemens' is retired this week.
-fig1=recap_fig(figs[0],
-  'Illustration: a man sitting still in a wooden armchair with his arms folded, at ease, looking out at the viewer',
-  'Filed a week ago, when he had not played and his title odds had gone up &middot; Powell, before the '
-  'semi&ndash;final &middot; illustration, not a photograph')
-fig2=''
+# Both interviews now carry their own portrait, generated 29 Dec and banked in art/.
+# Markup lives in gen/art.py so the generator and any hand-patch cannot drift apart.
+# (The old path carried Powell's portrait forward into interview 1 with a dated
+#  look-back caption, because delivery failed that run. It no longer applies.)
+import art as artmod
+fig1=artmod.counihan()
+fig2=artmod.haas()
 
 # ---- 2. rebuild the three editorial regions -------------------------------------
 s=splice(s,'FRONT', front17.build(lead))
